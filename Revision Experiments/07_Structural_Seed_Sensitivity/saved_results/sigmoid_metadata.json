@@ -1,0 +1,39 @@
+{
+  "mode": "sigmoid",
+  "grid": 80,
+  "steps": 60,
+  "prob": 0.5,
+  "source_hash": "026f1edb012185352f593a4342dd9df32c10656243c281f2280f429d8e524f44",
+  "codec_bounds": {
+    "gzip": {
+      "min": 0.0030729166666666665,
+      "max": 0.5719270833333333
+    },
+    "lzma": {
+      "min": 0.006666666666666667,
+      "max": 0.4716666666666667
+    },
+    "zlib": {
+      "min": 0.002447916666666667,
+      "max": 0.5713020833333333
+    }
+  },
+  "lambda_values": [
+    0.2,
+    0.7,
+    1.25,
+    1.5,
+    1.75,
+    2.5,
+    3.0,
+    4.0
+  ],
+  "configurations": 64,
+  "seed_ensembles": 4,
+  "metric_details": "Original notebook: PNG to RGB to gzip/lzma/zlib; 100-bin occupied-bin count; state precision 5",
+  "sd_definition": "sample SD across seeded fixed-configuration ensembles, ddof=1",
+  "interpretation_limit": "Selected subset is not original full-configuration curve.",
+  "fresh_data_only": true,
+  "original_cpp_sha256_verified": true,
+  "step_count_enforced_60": true
+}

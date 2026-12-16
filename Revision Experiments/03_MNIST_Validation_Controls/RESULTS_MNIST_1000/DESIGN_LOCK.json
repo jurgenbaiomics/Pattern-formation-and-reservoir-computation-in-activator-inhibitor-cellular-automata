@@ -1,0 +1,148 @@
+{
+  "design_sha256": "9cfbc19451f5260261aa157a7c30b5acc43d31cc15f611c1f5b4ada9585a08f0",
+  "protocol": {
+    "base_seed": 31007,
+    "configs": [
+      {
+        "Ra": 1,
+        "Ri": 3,
+        "Wa": 0.2,
+        "Wi": 0.8,
+        "lb": 0.4,
+        "name": "N1",
+        "nested": true
+      },
+      {
+        "Ra": 1,
+        "Ri": 3,
+        "Wa": 0.2,
+        "Wi": 0.8,
+        "lb": 0.8,
+        "name": "N2",
+        "nested": true
+      },
+      {
+        "Ra": 4,
+        "Ri": 2,
+        "Wa": 0.3,
+        "Wi": 0.6,
+        "lb": 0.4,
+        "name": "A1",
+        "nested": false
+      },
+      {
+        "Ra": 4,
+        "Ri": 2,
+        "Wa": 0.3,
+        "Wi": 0.6,
+        "lb": 0.8,
+        "name": "A2",
+        "nested": false
+      },
+      {
+        "Ra": 4,
+        "Ri": 2,
+        "Wa": 0.3,
+        "Wi": 0.6,
+        "lb": 1.0,
+        "name": "A3",
+        "nested": false
+      },
+      {
+        "Ra": 4,
+        "Ri": 2,
+        "Wa": 0.3,
+        "Wi": 0.6,
+        "lb": 1.2,
+        "name": "A4",
+        "nested": false
+      },
+      {
+        "Ra": 3,
+        "Ri": 2,
+        "Wa": 0.3,
+        "Wi": 0.6,
+        "lb": 0.8,
+        "name": "A5",
+        "nested": false
+      },
+      {
+        "Ra": 4,
+        "Ri": 3,
+        "Wa": 0.3,
+        "Wi": 0.6,
+        "lb": 0.8,
+        "name": "A6",
+        "nested": false
+      }
+    ],
+    "data_mode": "mnist",
+    "embedding": "MSB-to-LSB 8 bitplanes; per-image-per-plane random offsets frozen within run and shared across every model/configuration/split",
+    "include_cnn": true,
+    "include_mlp": true,
+    "interpretation_boundaries": [
+      "No claim of dynamical criticality",
+      "No causal proof of activator-inhibitor superiority from correlations",
+      "Not a reconstruction of historical MNIST figures"
+    ],
+    "iterations": 5,
+    "ld": 28,
+    "linear_control": "(1-lambda)x + lambda*(Wa*Na-Wi*Ni)/(Wa*area_a+Wi*area_i); unbounded linear map",
+    "official_test_pool_last": 10000,
+    "official_train_pool_first": 60000,
+    "original_source_sha256": "4b42f379fafddf2fabe2ca284b8f019486db24bdd9767a54642cc7643eba6f67",
+    "pool": 2,
+    "random_control": "fixed signed zero-mean random convolution stencil at max radius, thresholded; original lambda relaxation",
+    "raw_logreg_grid": [
+      0.1,
+      1.0
+    ],
+    "readout": "ridge",
+    "readout_grid": [
+      0.1,
+      10.0
+    ],
+    "readout_preprocessing": "StandardScaler fit on training features only; same linear readout family/grid on every reservoir/control",
+    "release": "MNIST-R1-05/1.0",
+    "rep": 1,
+    "research_objective": "validation-selected paired MNIST comparison, Reviewer 1 points 3 and 4",
+    "reservoir_models": [
+      "ai",
+      "leak",
+      "linear",
+      "random_ca",
+      "identity"
+    ],
+    "runs": 5,
+    "secondary_contrasts": [
+      "AI_NON_NESTED minus LINEAR at same configuration",
+      "AI_NON_NESTED minus RANDOM_CA at same configuration",
+      "AI_NESTED minus LEAK at selected nested configuration"
+    ],
+    "selection": "maximum validation accuracy per group, deterministic tie-breaking by key",
+    "selection_groups": [
+      "AI_NON_NESTED",
+      "AI_NESTED",
+      "LEAK",
+      "LINEAR",
+      "RANDOM_CA",
+      "IDENTITY",
+      "RAW_LOGREG",
+      "RAW_MLP",
+      "RAW_CNN"
+    ],
+    "single_primary_contrast": "AI_NON_NESTED minus LEAK at the validation-selected AI configuration",
+    "test_n": 500,
+    "test_policy": "Only validation-selected models and prespecified matched controls; no test-selected maxima",
+    "train_n": 1000,
+    "val_n": 300
+  },
+  "source_hashes": {
+    "mnist_rc_ca_cuda_v1faithful_stable_protocolsafe.py": "4b42f379fafddf2fabe2ca284b8f019486db24bdd9767a54642cc7643eba6f67",
+    "r105_core.py": "12a67248c4d775081cee01504dd98a007c6a5368e14c09af00472641bc673040",
+    "r105_plot.py": "1aee644d21348327cbc2cdce62b332c55e6711bbd52fe251ff116e70ad5319b2",
+    "r105_run.py": "e6bc75ff160d961573dedef77b1558ddb94be08a917a9e29143c264830a9862f",
+    "r105_verify.py": "0296c7eed4fa257ea29edbec6d965ab5a4d01b0a5663cd489834656e225c60e1"
+  },
+  "source_release": "MNIST-R1-05/1.0"
+}

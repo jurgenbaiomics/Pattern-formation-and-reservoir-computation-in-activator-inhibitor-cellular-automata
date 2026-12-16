@@ -1,0 +1,47 @@
+{
+  "config_ids": [
+    "Ra1_Ri3_Q2",
+    "Ra1_Ri3_Q3",
+    "Ra1_Ri3_Q4",
+    "Ra2_Ri2_Q2",
+    "Ra2_Ri2_Q3",
+    "Ra2_Ri2_Q4",
+    "Ra2_Ri3_Q2",
+    "Ra2_Ri3_Q3",
+    "Ra2_Ri3_Q4",
+    "Ra3_Ri2_Q2",
+    "Ra3_Ri2_Q3",
+    "Ra3_Ri2_Q4",
+    "Ra3_Ri4_Q2",
+    "Ra3_Ri4_Q3",
+    "Ra3_Ri4_Q4",
+    "Ra4_Ri2_Q2",
+    "Ra4_Ri2_Q3",
+    "Ra4_Ri2_Q4",
+    "Ra4_Ri3_Q2",
+    "Ra4_Ri3_Q3",
+    "Ra4_Ri3_Q4",
+    "Ra4_Ri4_Q2",
+    "Ra4_Ri4_Q3",
+    "Ra4_Ri4_Q4"
+  ],
+  "design_sha256": "a24d38f6f6c5afc9a3c89e13e6decebf43c27231d9a561a95ba565a768b6e0a9",
+  "lambdas": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2,
+    1.4,
+    1.6,
+    1.8
+  ],
+  "mnist_test_evaluated": false,
+  "mode": "OFFICIAL_MNIST",
+  "seeds": [
+    510001,
+    510998
+  ],
+  "stage": "screen"
+}

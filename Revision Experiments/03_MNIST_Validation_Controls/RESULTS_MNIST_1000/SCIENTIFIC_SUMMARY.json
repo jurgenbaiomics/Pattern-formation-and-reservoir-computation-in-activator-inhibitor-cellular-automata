@@ -1,0 +1,33 @@
+{
+  "status": "PLOTS_GENERATED",
+  "data_type": "OFFICIAL_MNIST",
+  "runs": 5,
+  "primary_contrast": "AI_NON_NESTED minus LEAK at the validation-selected AI configuration",
+  "paired_differences": {
+    "LEAK_MATCHED": {
+      "mean": 0.422,
+      "ci95": [
+        0.36199999999999993,
+        0.48200000000000004
+      ],
+      "n_runs": 5
+    },
+    "LINEAR_MATCHED": {
+      "mean": 0.15960000000000002,
+      "ci95": [
+        0.1444,
+        0.17359999999999998
+      ],
+      "n_runs": 5
+    },
+    "RANDOM_CA_MATCHED": {
+      "mean": 0.009599999999999987,
+      "ci95": [
+        -0.019200000000000016,
+        0.03839999999999999
+      ],
+      "n_runs": 5
+    }
+  },
+  "all_test_selection_frozen": true
+}

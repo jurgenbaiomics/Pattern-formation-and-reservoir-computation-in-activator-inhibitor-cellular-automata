@@ -1,0 +1,11 @@
+{
+  "design_sha256": "9cfbc19451f5260261aa157a7c30b5acc43d31cc15f611c1f5b4ada9585a08f0",
+  "elapsed_sec": 40.76269578933716,
+  "predictions_sha256": "597e36598f36391d1d11694af5da108a7aa935f9b509bb3cb762343511e8352c",
+  "run": 5,
+  "selection_lock_sha256": "e8c6ff055f1dc9ff28376fb01d363abcb59afb206bcf69e0d755cd233aebd292",
+  "status": "COMPLETE",
+  "test_plan_sha256": "06fbf1ec2c35f806aa437544ef00ba6bae80d1a8897e55363d8bb066acdfee98",
+  "test_scores_sha256": "64062cd1a0f2dc7ecfcfb3a5afaa0ccd5ce1c1594012751ea7918e9bb17a4cb1",
+  "warning": "Test set was never used for parameter selection; synthetic smoke runs are not scientific evidence."
+}

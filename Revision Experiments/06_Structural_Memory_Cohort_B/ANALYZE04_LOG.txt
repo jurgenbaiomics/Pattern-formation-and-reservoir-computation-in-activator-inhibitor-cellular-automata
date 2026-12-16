@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "n_primary_comparisons": 4,
+  "same_positive_direction_count": 4,
+  "n_seed_stability_rows": 40,
+  "n_dpc_sensitivity_rows": 22,
+  "hierarchical_bootstraps": 1200,
+  "primary_analysis_unmodified": true,
+  "experiment_frozen_sha256": "55e072328ab8c501a302e357b58eaae8b3cdfcd8b4f4fbab419d73373a3d2543"
+}
+ family          metric  reference_within_tuning_rho  confirmation_within_tuning_rho  reference_cluster_ci95_low  reference_cluster_ci95_high  confirmation_cluster_ci95_low  confirmation_cluster_ci95_high  confirmation_exact_geometry_cluster_p  confirmation_holm_four_p  reference_within_geometry_rho  confirmation_within_geometry_rho  confirmation_exact_tuning_cluster_p  same_positive_direction
+sigmoid         DNOS_p7                     0.831249                        0.805502                    0.417049                     0.950268                       0.331352                        0.952034                               0.003869                  0.011607                       0.558703                          0.558980                             0.012500                     True
+sigmoid DPC_three_codec                     0.767438                        0.861186                    0.222636                     0.940208                       0.432981                        0.953175                               0.000595                  0.002381                       0.539808                          0.627614                             0.001389                     True
+   step         DNOS_p7                     0.511523                        0.552208                   -0.152942                     0.700688                      -0.163399                        0.746364                               0.013988                  0.027976                       0.023940                          0.131020                             0.712500                     True
+   step DPC_three_codec                     0.603163                        0.608916                    0.019026                     0.713536                       0.025956                        0.704411                               0.021627                  0.027976                      -0.258059                         -0.313926                             0.320833                     True

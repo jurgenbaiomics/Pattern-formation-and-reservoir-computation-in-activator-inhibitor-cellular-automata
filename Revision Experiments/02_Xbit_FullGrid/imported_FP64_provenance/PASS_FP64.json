@@ -1,0 +1,14 @@
+{
+  "status": "PASS_COMPLETE_FP64",
+  "version": "FIGURE6-FULL-20261115-FP64-RECOVERY-v2",
+  "n_rows": 3840,
+  "origin_counts": {
+    "rescored_from_v1_raw": 2469,
+    "new_simulation": 1371
+  },
+  "rows_with_changed_delayed_predictions": 277,
+  "changed_delayed_prediction_bits": 5769,
+  "source_v1_csv_sha256": "f817b690c579ebeba3aeba9ffc8fd31e8a0ddce86754494150c06eb280dd5582",
+  "fp64_csv_sha256": "6bf481f240271184cccab4f474fcda678b78581ddcd845a8d1e3eaf65ef778a8",
+  "note": "Stored per-bit values are rechecked by verify_fp64.py --deep."
+}

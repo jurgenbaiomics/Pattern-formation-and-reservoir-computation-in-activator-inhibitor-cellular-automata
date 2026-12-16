@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "n_primary_comparisons": 4,
+  "same_positive_direction_count": 4,
+  "n_seed_stability_rows": 40,
+  "n_dpc_sensitivity_rows": 22,
+  "hierarchical_bootstraps": 1200,
+  "primary_analysis_unmodified": true,
+  "experiment_frozen_sha256": "55e072328ab8c501a302e357b58eaae8b3cdfcd8b4f4fbab419d73373a3d2543"
+}

@@ -1,0 +1,75 @@
+{
+  "version": "FIGURE6-FULL-20261115-FP64-RECOVERY-v2",
+  "type": "RECOVERED_FULL_GRID",
+  "source_v1_csv_sha256": "f817b690c579ebeba3aeba9ffc8fd31e8a0ddce86754494150c06eb280dd5582",
+  "source_v1_protocol_sha256": "ef26dfc2c489f45a107a29a6dd3c8be80e9cf00764e1c3551b4eb86c9bd4cac0",
+  "source_v1_row_count": 2469,
+  "source_v1_version": "FIGURE6-FULL-20261115-v1",
+  "source_v1_file_sha256": {
+    "fresh_xmem.py": "55e072328ab8c501a302e357b58eaae8b3cdfcd8b4f4fbab419d73373a3d2543",
+    "figure6_pilot.py": "b2389aeb00c98498cf0e7b1f709b61cde27c5cd922bebb1de0d3b6ec2fe4beeb",
+    "figure6_full.py": "5262292b3456f9f7dd473f59c6e3f43d4c4a01f3177a8536a859a0e6f297093c"
+  },
+  "recovery_script_sha256": "1cf57d70a9cc8bc78ca32f845659e83591ee4a0630050b81cd3049cf9784a05f",
+  "n_jobs": 3840,
+  "projection_seeds": [
+    33001,
+    33002,
+    33003,
+    33004,
+    33005,
+    33006,
+    33007,
+    33008,
+    33009,
+    33010
+  ],
+  "protocol": {
+    "side": 24,
+    "input_bit_count": 5,
+    "distractor_count": 19,
+    "reservoir_updates_per_token": 2,
+    "injection_fraction": 0.4,
+    "pooled_block": 3,
+    "alpha_ridge": 10.0,
+    "memory_seeds": [
+      33001,
+      33002,
+      33003,
+      33004,
+      33005,
+      33006,
+      33007,
+      33008,
+      33009,
+      33010
+    ],
+    "autonomous_replicates": 24,
+    "autonomous_seed": 40211,
+    "input_mask_seed": 7611,
+    "input_projection": "fixed_per_seed_across_tokens_and_episodes",
+    "fold_seed": 90311,
+    "cv_folds": 4,
+    "dnos_legacy_p": 7,
+    "dnos_alt_bins": 100,
+    "dpc_bins": 100,
+    "permutation_seed": 70971,
+    "permutations": 2000,
+    "constant_state_norm": "zero_if_out_of_range_constant",
+    "snapshot": "independent_autonomous_final_state",
+    "dpc_bytes": "observed_uint8_RGB_triplicated (NOT historical PNG renderer)",
+    "primary_outcome": "fourfold_heldout_bit_accuracy",
+    "secondary_outcome": "immediate_bit_decoding_positive_control",
+    "primary_metrics": [
+      "DNOS_p7",
+      "DPC_three_codec"
+    ]
+  },
+  "software": {
+    "python": "3.12.9 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:49:16) [MSC v.1929 64 bit (AMD64)]",
+    "numpy": "2.0.2",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "change": "Readout StandardScaler and Ridge use float64 arrays. Original float32 CA feature arrays and CA dynamics are unchanged. Every v1 row is rescored from saved features with the same new readout; no v1 results are mixed.",
+  "methods_limitation": "Float64 scaler avoids float32 underflow; it does not imply the historical W_d score was recovered."
+}

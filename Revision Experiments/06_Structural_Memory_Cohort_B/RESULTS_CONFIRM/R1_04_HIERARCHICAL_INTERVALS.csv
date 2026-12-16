@@ -1,0 +1,5 @@
+family,metric,n_bootstrap,joint_resample_ci95_low,joint_resample_ci95_high,joint_resample_median,conditioning
+sigmoid,DNOS_p7,1200,0.24586836486062855,0.9396905869804246,0.7787351560970351,"family minmax DPC bounds fixed; resample 8 geometries, 10 mask seeds, 24 common autonomous replicate IDs"
+sigmoid,DPC_three_codec,1200,0.4129203606971654,0.9509264079251141,0.8241817987157039,"family minmax DPC bounds fixed; resample 8 geometries, 10 mask seeds, 24 common autonomous replicate IDs"
+step,DNOS_p7,1200,-0.2523947484793534,0.7618610433752658,0.5439694778309665,"family minmax DPC bounds fixed; resample 8 geometries, 10 mask seeds, 24 common autonomous replicate IDs"
+step,DPC_three_codec,1200,0.07447032138530169,0.746814665212953,0.6054272548931112,"family minmax DPC bounds fixed; resample 8 geometries, 10 mask seeds, 24 common autonomous replicate IDs"

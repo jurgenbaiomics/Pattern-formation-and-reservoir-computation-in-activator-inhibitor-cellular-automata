@@ -1,0 +1,12 @@
+{
+  "design_sha256": "a24d38f6f6c5afc9a3c89e13e6decebf43c27231d9a561a95ba565a768b6e0a9",
+  "figures": [
+    "Figure_Wide_Five_Probe_Parameter_Survey.pdf",
+    "Figure_StageA_Validation_Screen.pdf"
+  ],
+  "publication_eligible": true,
+  "scale_note": "No direct absolute accuracy comparison across tasks; 50% Xbit vs 10% MNIST baselines",
+  "stageB_configs": 8,
+  "stageC_unseen_configs": 12,
+  "status": "PLOTS_FROM_VERIFIED_DATA"
+}

@@ -1,0 +1,18 @@
+{
+  "committed_units_unmodified": {
+    "screen": 48,
+    "tune": 6
+  },
+  "design_sha256_unchanged": "a24d38f6f6c5afc9a3c89e13e6decebf43c27231d9a561a95ba565a768b6e0a9",
+  "notes": "Readout-only numerical recovery. Prespecified experimental designs, CA trajectory arrays, old XBIT/MNIST predictions and Stage A selection unchanged.",
+  "numerical_fix": "Original float32 readout unchanged when successful. On sklearn nonfinite scaling failure, rerun that fit in float64, with subnormal float32 scale columns treated as unstandardized (scale=1), fitted solely on training folds.",
+  "old_lock_sha256": "b11690c5fe7d3113b09cb1cacca3ffc87c454b962709f916778439a408de2f83",
+  "old_readout_sha256": "997335ced7ac02e3a1e48ae6b06a7be77d9262dc138f74935bb4633d166e7951",
+  "patched_lock_sha256": "7e824f84809c5424d8d9a4c8699b829b0259aa5b8f0b4feb30a4faa2f99321be",
+  "patched_readout_sha256": "2c201392e727cabe5c38e629a76591db0810be8af4544acc401eabbb1bc37121",
+  "readouts_replayed_without_change": 7560,
+  "release": "PAPER2-WIDE-READOUT-RECOVERY/1.0",
+  "source_CA_unchanged": true,
+  "stage_data_unmodified": true,
+  "status": "PASS_NUMERIC_READOUT_PATCH"
+}

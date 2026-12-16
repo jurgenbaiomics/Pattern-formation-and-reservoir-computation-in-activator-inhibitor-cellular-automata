@@ -1,0 +1,38 @@
+{
+  "config_ids": [
+    "Ra2_Ri5_Q2",
+    "Ra2_Ri5_Q3",
+    "Ra2_Ri5_Q4",
+    "Ra5_Ri2_Q2",
+    "Ra5_Ri2_Q3",
+    "Ra5_Ri2_Q4",
+    "Ra5_Ri4_Q2",
+    "Ra5_Ri4_Q3",
+    "Ra5_Ri4_Q4",
+    "Ra5_Ri5_Q2",
+    "Ra5_Ri5_Q3",
+    "Ra5_Ri5_Q4"
+  ],
+  "design_sha256": "a24d38f6f6c5afc9a3c89e13e6decebf43c27231d9a561a95ba565a768b6e0a9",
+  "lambdas": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2,
+    1.4,
+    1.6,
+    1.8
+  ],
+  "mnist_test_evaluated": true,
+  "mode": "OFFICIAL_MNIST",
+  "seeds": [
+    730001,
+    730998,
+    731995,
+    732992,
+    733989
+  ],
+  "stage": "confirm"
+}

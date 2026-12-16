@@ -1,0 +1,12 @@
+{
+  "version": "FIGURE6-EXHAUSTIVE-PARALLEL-WRAPPER-v1",
+  "parallel_script_sha256": "b379c74a689ecd352413ba8060e13641729aa2f5ee076eef10585ccf95970c07",
+  "scientific_source_sha256": {
+    "fresh_xmem.py": "55e072328ab8c501a302e357b58eaae8b3cdfcd8b4f4fbab419d73373a3d2543",
+    "figure6_pilot.py": "b2389aeb00c98498cf0e7b1f709b61cde27c5cd922bebb1de0d3b6ec2fe4beeb",
+    "figure6_exhaustive.py": "5c7d891a0769ef0d8b320e06912441e09c06dbdfc086e709fb3ad01aff0c9856"
+  },
+  "note": "Same numerical routines as frozen source; only independent groups scheduled in separate processes",
+  "workers_initial": 4,
+  "chunk_groups_initial": 12
+}

@@ -1,0 +1,133 @@
+{
+  "release": "XMEM-R1-04/1.0",
+  "status": "PRESPECIFIED BEFORE R1-04 SIMULATION",
+  "purpose": "Independent seed confirmation of R1-03 configuration-matched DNOS/DPC and X-bit recall association",
+  "reference": "XMEM-R1-03 exploratory experiment",
+  "frozen_design": {
+    "n_configs": 96,
+    "family_levels": [
+      "sigmoid",
+      "step"
+    ],
+    "n_geometries_per_family": 8,
+    "n_tunings_per_family": 6,
+    "same_full_parameter_grid": true,
+    "readout_folds_same": true,
+    "same_24_pattern_calibration_ensemble_size": true,
+    "same_correction_to_input_injector": true,
+    "same_4bit_token_timeline_and_readout": true,
+    "same_primary_metric_definitions": true,
+    "same_conditional_exact_test_and_holm_correction": true,
+    "original_frozen_core_sha256": "55e072328ab8c501a302e357b58eaae8b3cdfcd8b4f4fbab419d73373a3d2543",
+    "protocol_fields_changed_only": [
+      "autonomous_seed",
+      "input_mask_seed",
+      "memory_seeds"
+    ],
+    "full_parameters": {
+      "side": 24,
+      "input_bit_count": 5,
+      "distractor_count": 19,
+      "reservoir_updates_per_token": 2,
+      "injection_fraction": 0.4,
+      "pooled_block": 3,
+      "alpha_ridge": 10.0,
+      "memory_seeds": [
+        2201,
+        2203,
+        2207,
+        2213,
+        2221,
+        2237,
+        2243,
+        2251,
+        2267,
+        2281
+      ],
+      "autonomous_replicates": 24,
+      "autonomous_seed": 940217,
+      "input_mask_seed": 830101,
+      "input_projection": "fixed_per_seed_across_tokens_and_episodes",
+      "fold_seed": 90311,
+      "cv_folds": 4,
+      "dnos_legacy_p": 7,
+      "dnos_alt_bins": 100,
+      "dpc_bins": 100,
+      "permutation_seed": 70971,
+      "permutations": 2000,
+      "constant_state_norm": "zero_if_out_of_range_constant",
+      "snapshot": "independent_autonomous_final_state",
+      "dpc_bytes": "observed_uint8_RGB_triplicated (NOT historical PNG renderer)",
+      "primary_outcome": "fourfold_heldout_bit_accuracy",
+      "secondary_outcome": "immediate_bit_decoding_positive_control",
+      "primary_metrics": [
+        "DNOS_p7",
+        "DPC_three_codec"
+      ]
+    }
+  },
+  "prespecified_primary_analysis": {
+    "outcome": "held-out delayed bit accuracy aggregated per complete configuration",
+    "metrics": [
+      "DNOS_p7",
+      "DPC_three_codec"
+    ],
+    "families": [
+      "sigmoid",
+      "step"
+    ],
+    "primary_statistic": "Spearman rho on configuration-level arrays de-meaned within tuning",
+    "null": "exact 8! permutations of whole geometry profiles, held fixed across six tuning values",
+    "multiple_comparisons": "Holm adjustment across all four primary associations",
+    "replication_decision": "Assess same direction as R1-03 on four metrics and consistency of 95% cluster-bootstrap intervals; do not require re-significance of weak logistic-step signals",
+    "secondary_statistic": "Within spatial geometry, 6! exact whole-tuning-profile permutations",
+    "replication_samples": "10 NEW write-mask seeds and 24 NEW autonomous pattern replicates per complete configuration",
+    "uncertainty": "95% geometry-cluster bootstrap from unchanged code, plus exploratory 95% hierarchical geometry+mask-seed+pattern bootstrap and per-seed stability",
+    "sensitivity_prespecified": [
+      "same RGB raster and gzip/lzma/zlib individually",
+      "reference-R1-03 family-wide minmax bounds",
+      "new cohort family-wide minmax bounds",
+      "cross-family minmax bounds",
+      "per-family 1st/99th percentile clipped bounds",
+      "bin counts 50, 100, and 200",
+      "one-channel uint8 raster and bz2 additional compressor"
+    ],
+    "sensitivity_secondary_no_multiple_test_claim": true
+  },
+  "limitations": [
+    "No independent new geometry draws: the 8 geometries and 6 tuning values are repeated",
+    "Same 32 unique five-bit sequences recur; only mask and autonomous random streams are new",
+    "Autonomous final-state DNOS/DPC and input-driven memory test different trajectories",
+    "All CA and readout mechanisms use frozen R1-03 engine, not historical X-bit implementation",
+    "Fixed-pool DPC estimates are sample and normalisation dependent"
+  ],
+  "frozen_checks": {
+    "status": "FROZEN_CHECKS_PASS",
+    "original_core_sha256": "55e072328ab8c501a302e357b58eaae8b3cdfcd8b4f4fbab419d73373a3d2543",
+    "old_memory_seeds": [
+      1101,
+      1103,
+      1109,
+      1117,
+      1123
+    ],
+    "independent_new_memory_seeds": [
+      2201,
+      2203,
+      2207,
+      2213,
+      2221,
+      2237,
+      2243,
+      2251,
+      2267,
+      2281
+    ],
+    "changed_protocol_fields": [
+      "autonomous_seed",
+      "input_mask_seed",
+      "memory_seeds"
+    ],
+    "number_configs": 96
+  }
+}

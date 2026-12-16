@@ -1,0 +1,1093 @@
+{
+  "side": 24,
+  "input_bit_count": 5,
+  "distractor_count": 19,
+  "reservoir_updates_per_token": 2,
+  "injection_fraction": 0.4,
+  "pooled_block": 3,
+  "alpha_ridge": 10.0,
+  "memory_seeds": [
+    1101,
+    1103,
+    1109,
+    1117,
+    1123
+  ],
+  "autonomous_replicates": 24,
+  "autonomous_seed": 40211,
+  "input_mask_seed": 7611,
+  "input_projection": "fixed_per_seed_across_tokens_and_episodes",
+  "fold_seed": 90311,
+  "cv_folds": 4,
+  "dnos_legacy_p": 7,
+  "dnos_alt_bins": 100,
+  "dpc_bins": 100,
+  "permutation_seed": 70971,
+  "permutations": 2000,
+  "constant_state_norm": "zero_if_out_of_range_constant",
+  "snapshot": "independent_autonomous_final_state",
+  "dpc_bytes": "observed_uint8_RGB_triplicated (NOT historical PNG renderer)",
+  "primary_outcome": "fourfold_heldout_bit_accuracy",
+  "secondary_outcome": "immediate_bit_decoding_positive_control",
+  "primary_metrics": [
+    "DNOS_p7",
+    "DPC_three_codec"
+  ],
+  "version": "XMEM-R1-03/1.0.0",
+  "geometries": [
+    [
+      "G01",
+      1,
+      2,
+      0.9,
+      0.2
+    ],
+    [
+      "G02",
+      1,
+      3,
+      0.8,
+      0.2
+    ],
+    [
+      "G03",
+      1,
+      4,
+      0.9,
+      0.1
+    ],
+    [
+      "G04",
+      2,
+      3,
+      0.8,
+      0.3
+    ],
+    [
+      "G05",
+      2,
+      4,
+      0.7,
+      0.3
+    ],
+    [
+      "G06",
+      2,
+      5,
+      0.9,
+      0.2
+    ],
+    [
+      "G07",
+      3,
+      4,
+      0.9,
+      0.4
+    ],
+    [
+      "G08",
+      3,
+      5,
+      0.7,
+      0.3
+    ]
+  ],
+  "tuning_grids": {
+    "sigmoid": [
+      0.5,
+      1.5,
+      3.0,
+      5.5,
+      10.0,
+      15.0
+    ],
+    "step": [
+      0.35,
+      0.65,
+      0.8,
+      1.0,
+      1.25,
+      1.6
+    ]
+  },
+  "source_equations": [
+    "C++ ReCALogTuringPStatesCore.cpp::cellular_automata",
+    "C++ ReCASigmoidTuringPStatesCore.cpp::cellular_automata"
+  ],
+  "injection_modification": "selected sites are exactly overwritten by their 4-bit token; a seeded input projection is held fixed across tokens and episodes (NOT historical random_shuffle per call)",
+  "historical_reproduction": false,
+  "dataset": "all 32 five-bit sequences, 19 distractors, one cue, five response tokens",
+  "evaluation": "four disjoint held-out sequence groups, same folds across configs",
+  "interpretation": "new matched computational experiment, not Figure 6/7 rerun",
+  "configs": [
+    {
+      "config_id": "sig_G01_t0.5",
+      "family": "sigmoid",
+      "tuning": 0.5,
+      "geo_id": "G01",
+      "Ra": 1,
+      "Ri": 2,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "sig_G02_t0.5",
+      "family": "sigmoid",
+      "tuning": 0.5,
+      "geo_id": "G02",
+      "Ra": 1,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "sig_G03_t0.5",
+      "family": "sigmoid",
+      "tuning": 0.5,
+      "geo_id": "G03",
+      "Ra": 1,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.1
+    },
+    {
+      "config_id": "sig_G04_t0.5",
+      "family": "sigmoid",
+      "tuning": 0.5,
+      "geo_id": "G04",
+      "Ra": 2,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "sig_G05_t0.5",
+      "family": "sigmoid",
+      "tuning": 0.5,
+      "geo_id": "G05",
+      "Ra": 2,
+      "Ri": 4,
+      "Wa": 0.7,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "sig_G06_t0.5",
+      "family": "sigmoid",
+      "tuning": 0.5,
+      "geo_id": "G06",
+      "Ra": 2,
+      "Ri": 5,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "sig_G07_t0.5",
+      "family": "sigmoid",
+      "tuning": 0.5,
+      "geo_id": "G07",
+      "Ra": 3,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.4
+    },
+    {
+      "config_id": "sig_G08_t0.5",
+      "family": "sigmoid",
+      "tuning": 0.5,
+      "geo_id": "G08",
+      "Ra": 3,
+      "Ri": 5,
+      "Wa": 0.7,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "sig_G01_t1.5",
+      "family": "sigmoid",
+      "tuning": 1.5,
+      "geo_id": "G01",
+      "Ra": 1,
+      "Ri": 2,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "sig_G02_t1.5",
+      "family": "sigmoid",
+      "tuning": 1.5,
+      "geo_id": "G02",
+      "Ra": 1,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "sig_G03_t1.5",
+      "family": "sigmoid",
+      "tuning": 1.5,
+      "geo_id": "G03",
+      "Ra": 1,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.1
+    },
+    {
+      "config_id": "sig_G04_t1.5",
+      "family": "sigmoid",
+      "tuning": 1.5,
+      "geo_id": "G04",
+      "Ra": 2,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "sig_G05_t1.5",
+      "family": "sigmoid",
+      "tuning": 1.5,
+      "geo_id": "G05",
+      "Ra": 2,
+      "Ri": 4,
+      "Wa": 0.7,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "sig_G06_t1.5",
+      "family": "sigmoid",
+      "tuning": 1.5,
+      "geo_id": "G06",
+      "Ra": 2,
+      "Ri": 5,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "sig_G07_t1.5",
+      "family": "sigmoid",
+      "tuning": 1.5,
+      "geo_id": "G07",
+      "Ra": 3,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.4
+    },
+    {
+      "config_id": "sig_G08_t1.5",
+      "family": "sigmoid",
+      "tuning": 1.5,
+      "geo_id": "G08",
+      "Ra": 3,
+      "Ri": 5,
+      "Wa": 0.7,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "sig_G01_t3",
+      "family": "sigmoid",
+      "tuning": 3.0,
+      "geo_id": "G01",
+      "Ra": 1,
+      "Ri": 2,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "sig_G02_t3",
+      "family": "sigmoid",
+      "tuning": 3.0,
+      "geo_id": "G02",
+      "Ra": 1,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "sig_G03_t3",
+      "family": "sigmoid",
+      "tuning": 3.0,
+      "geo_id": "G03",
+      "Ra": 1,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.1
+    },
+    {
+      "config_id": "sig_G04_t3",
+      "family": "sigmoid",
+      "tuning": 3.0,
+      "geo_id": "G04",
+      "Ra": 2,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "sig_G05_t3",
+      "family": "sigmoid",
+      "tuning": 3.0,
+      "geo_id": "G05",
+      "Ra": 2,
+      "Ri": 4,
+      "Wa": 0.7,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "sig_G06_t3",
+      "family": "sigmoid",
+      "tuning": 3.0,
+      "geo_id": "G06",
+      "Ra": 2,
+      "Ri": 5,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "sig_G07_t3",
+      "family": "sigmoid",
+      "tuning": 3.0,
+      "geo_id": "G07",
+      "Ra": 3,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.4
+    },
+    {
+      "config_id": "sig_G08_t3",
+      "family": "sigmoid",
+      "tuning": 3.0,
+      "geo_id": "G08",
+      "Ra": 3,
+      "Ri": 5,
+      "Wa": 0.7,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "sig_G01_t5.5",
+      "family": "sigmoid",
+      "tuning": 5.5,
+      "geo_id": "G01",
+      "Ra": 1,
+      "Ri": 2,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "sig_G02_t5.5",
+      "family": "sigmoid",
+      "tuning": 5.5,
+      "geo_id": "G02",
+      "Ra": 1,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "sig_G03_t5.5",
+      "family": "sigmoid",
+      "tuning": 5.5,
+      "geo_id": "G03",
+      "Ra": 1,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.1
+    },
+    {
+      "config_id": "sig_G04_t5.5",
+      "family": "sigmoid",
+      "tuning": 5.5,
+      "geo_id": "G04",
+      "Ra": 2,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "sig_G05_t5.5",
+      "family": "sigmoid",
+      "tuning": 5.5,
+      "geo_id": "G05",
+      "Ra": 2,
+      "Ri": 4,
+      "Wa": 0.7,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "sig_G06_t5.5",
+      "family": "sigmoid",
+      "tuning": 5.5,
+      "geo_id": "G06",
+      "Ra": 2,
+      "Ri": 5,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "sig_G07_t5.5",
+      "family": "sigmoid",
+      "tuning": 5.5,
+      "geo_id": "G07",
+      "Ra": 3,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.4
+    },
+    {
+      "config_id": "sig_G08_t5.5",
+      "family": "sigmoid",
+      "tuning": 5.5,
+      "geo_id": "G08",
+      "Ra": 3,
+      "Ri": 5,
+      "Wa": 0.7,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "sig_G01_t10",
+      "family": "sigmoid",
+      "tuning": 10.0,
+      "geo_id": "G01",
+      "Ra": 1,
+      "Ri": 2,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "sig_G02_t10",
+      "family": "sigmoid",
+      "tuning": 10.0,
+      "geo_id": "G02",
+      "Ra": 1,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "sig_G03_t10",
+      "family": "sigmoid",
+      "tuning": 10.0,
+      "geo_id": "G03",
+      "Ra": 1,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.1
+    },
+    {
+      "config_id": "sig_G04_t10",
+      "family": "sigmoid",
+      "tuning": 10.0,
+      "geo_id": "G04",
+      "Ra": 2,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "sig_G05_t10",
+      "family": "sigmoid",
+      "tuning": 10.0,
+      "geo_id": "G05",
+      "Ra": 2,
+      "Ri": 4,
+      "Wa": 0.7,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "sig_G06_t10",
+      "family": "sigmoid",
+      "tuning": 10.0,
+      "geo_id": "G06",
+      "Ra": 2,
+      "Ri": 5,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "sig_G07_t10",
+      "family": "sigmoid",
+      "tuning": 10.0,
+      "geo_id": "G07",
+      "Ra": 3,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.4
+    },
+    {
+      "config_id": "sig_G08_t10",
+      "family": "sigmoid",
+      "tuning": 10.0,
+      "geo_id": "G08",
+      "Ra": 3,
+      "Ri": 5,
+      "Wa": 0.7,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "sig_G01_t15",
+      "family": "sigmoid",
+      "tuning": 15.0,
+      "geo_id": "G01",
+      "Ra": 1,
+      "Ri": 2,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "sig_G02_t15",
+      "family": "sigmoid",
+      "tuning": 15.0,
+      "geo_id": "G02",
+      "Ra": 1,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "sig_G03_t15",
+      "family": "sigmoid",
+      "tuning": 15.0,
+      "geo_id": "G03",
+      "Ra": 1,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.1
+    },
+    {
+      "config_id": "sig_G04_t15",
+      "family": "sigmoid",
+      "tuning": 15.0,
+      "geo_id": "G04",
+      "Ra": 2,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "sig_G05_t15",
+      "family": "sigmoid",
+      "tuning": 15.0,
+      "geo_id": "G05",
+      "Ra": 2,
+      "Ri": 4,
+      "Wa": 0.7,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "sig_G06_t15",
+      "family": "sigmoid",
+      "tuning": 15.0,
+      "geo_id": "G06",
+      "Ra": 2,
+      "Ri": 5,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "sig_G07_t15",
+      "family": "sigmoid",
+      "tuning": 15.0,
+      "geo_id": "G07",
+      "Ra": 3,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.4
+    },
+    {
+      "config_id": "sig_G08_t15",
+      "family": "sigmoid",
+      "tuning": 15.0,
+      "geo_id": "G08",
+      "Ra": 3,
+      "Ri": 5,
+      "Wa": 0.7,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "ste_G01_t0.35",
+      "family": "step",
+      "tuning": 0.35,
+      "geo_id": "G01",
+      "Ra": 1,
+      "Ri": 2,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "ste_G02_t0.35",
+      "family": "step",
+      "tuning": 0.35,
+      "geo_id": "G02",
+      "Ra": 1,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "ste_G03_t0.35",
+      "family": "step",
+      "tuning": 0.35,
+      "geo_id": "G03",
+      "Ra": 1,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.1
+    },
+    {
+      "config_id": "ste_G04_t0.35",
+      "family": "step",
+      "tuning": 0.35,
+      "geo_id": "G04",
+      "Ra": 2,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "ste_G05_t0.35",
+      "family": "step",
+      "tuning": 0.35,
+      "geo_id": "G05",
+      "Ra": 2,
+      "Ri": 4,
+      "Wa": 0.7,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "ste_G06_t0.35",
+      "family": "step",
+      "tuning": 0.35,
+      "geo_id": "G06",
+      "Ra": 2,
+      "Ri": 5,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "ste_G07_t0.35",
+      "family": "step",
+      "tuning": 0.35,
+      "geo_id": "G07",
+      "Ra": 3,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.4
+    },
+    {
+      "config_id": "ste_G08_t0.35",
+      "family": "step",
+      "tuning": 0.35,
+      "geo_id": "G08",
+      "Ra": 3,
+      "Ri": 5,
+      "Wa": 0.7,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "ste_G01_t0.65",
+      "family": "step",
+      "tuning": 0.65,
+      "geo_id": "G01",
+      "Ra": 1,
+      "Ri": 2,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "ste_G02_t0.65",
+      "family": "step",
+      "tuning": 0.65,
+      "geo_id": "G02",
+      "Ra": 1,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "ste_G03_t0.65",
+      "family": "step",
+      "tuning": 0.65,
+      "geo_id": "G03",
+      "Ra": 1,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.1
+    },
+    {
+      "config_id": "ste_G04_t0.65",
+      "family": "step",
+      "tuning": 0.65,
+      "geo_id": "G04",
+      "Ra": 2,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "ste_G05_t0.65",
+      "family": "step",
+      "tuning": 0.65,
+      "geo_id": "G05",
+      "Ra": 2,
+      "Ri": 4,
+      "Wa": 0.7,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "ste_G06_t0.65",
+      "family": "step",
+      "tuning": 0.65,
+      "geo_id": "G06",
+      "Ra": 2,
+      "Ri": 5,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "ste_G07_t0.65",
+      "family": "step",
+      "tuning": 0.65,
+      "geo_id": "G07",
+      "Ra": 3,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.4
+    },
+    {
+      "config_id": "ste_G08_t0.65",
+      "family": "step",
+      "tuning": 0.65,
+      "geo_id": "G08",
+      "Ra": 3,
+      "Ri": 5,
+      "Wa": 0.7,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "ste_G01_t0.8",
+      "family": "step",
+      "tuning": 0.8,
+      "geo_id": "G01",
+      "Ra": 1,
+      "Ri": 2,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "ste_G02_t0.8",
+      "family": "step",
+      "tuning": 0.8,
+      "geo_id": "G02",
+      "Ra": 1,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "ste_G03_t0.8",
+      "family": "step",
+      "tuning": 0.8,
+      "geo_id": "G03",
+      "Ra": 1,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.1
+    },
+    {
+      "config_id": "ste_G04_t0.8",
+      "family": "step",
+      "tuning": 0.8,
+      "geo_id": "G04",
+      "Ra": 2,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "ste_G05_t0.8",
+      "family": "step",
+      "tuning": 0.8,
+      "geo_id": "G05",
+      "Ra": 2,
+      "Ri": 4,
+      "Wa": 0.7,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "ste_G06_t0.8",
+      "family": "step",
+      "tuning": 0.8,
+      "geo_id": "G06",
+      "Ra": 2,
+      "Ri": 5,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "ste_G07_t0.8",
+      "family": "step",
+      "tuning": 0.8,
+      "geo_id": "G07",
+      "Ra": 3,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.4
+    },
+    {
+      "config_id": "ste_G08_t0.8",
+      "family": "step",
+      "tuning": 0.8,
+      "geo_id": "G08",
+      "Ra": 3,
+      "Ri": 5,
+      "Wa": 0.7,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "ste_G01_t1",
+      "family": "step",
+      "tuning": 1.0,
+      "geo_id": "G01",
+      "Ra": 1,
+      "Ri": 2,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "ste_G02_t1",
+      "family": "step",
+      "tuning": 1.0,
+      "geo_id": "G02",
+      "Ra": 1,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "ste_G03_t1",
+      "family": "step",
+      "tuning": 1.0,
+      "geo_id": "G03",
+      "Ra": 1,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.1
+    },
+    {
+      "config_id": "ste_G04_t1",
+      "family": "step",
+      "tuning": 1.0,
+      "geo_id": "G04",
+      "Ra": 2,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "ste_G05_t1",
+      "family": "step",
+      "tuning": 1.0,
+      "geo_id": "G05",
+      "Ra": 2,
+      "Ri": 4,
+      "Wa": 0.7,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "ste_G06_t1",
+      "family": "step",
+      "tuning": 1.0,
+      "geo_id": "G06",
+      "Ra": 2,
+      "Ri": 5,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "ste_G07_t1",
+      "family": "step",
+      "tuning": 1.0,
+      "geo_id": "G07",
+      "Ra": 3,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.4
+    },
+    {
+      "config_id": "ste_G08_t1",
+      "family": "step",
+      "tuning": 1.0,
+      "geo_id": "G08",
+      "Ra": 3,
+      "Ri": 5,
+      "Wa": 0.7,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "ste_G01_t1.25",
+      "family": "step",
+      "tuning": 1.25,
+      "geo_id": "G01",
+      "Ra": 1,
+      "Ri": 2,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "ste_G02_t1.25",
+      "family": "step",
+      "tuning": 1.25,
+      "geo_id": "G02",
+      "Ra": 1,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "ste_G03_t1.25",
+      "family": "step",
+      "tuning": 1.25,
+      "geo_id": "G03",
+      "Ra": 1,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.1
+    },
+    {
+      "config_id": "ste_G04_t1.25",
+      "family": "step",
+      "tuning": 1.25,
+      "geo_id": "G04",
+      "Ra": 2,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "ste_G05_t1.25",
+      "family": "step",
+      "tuning": 1.25,
+      "geo_id": "G05",
+      "Ra": 2,
+      "Ri": 4,
+      "Wa": 0.7,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "ste_G06_t1.25",
+      "family": "step",
+      "tuning": 1.25,
+      "geo_id": "G06",
+      "Ra": 2,
+      "Ri": 5,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "ste_G07_t1.25",
+      "family": "step",
+      "tuning": 1.25,
+      "geo_id": "G07",
+      "Ra": 3,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.4
+    },
+    {
+      "config_id": "ste_G08_t1.25",
+      "family": "step",
+      "tuning": 1.25,
+      "geo_id": "G08",
+      "Ra": 3,
+      "Ri": 5,
+      "Wa": 0.7,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "ste_G01_t1.6",
+      "family": "step",
+      "tuning": 1.6,
+      "geo_id": "G01",
+      "Ra": 1,
+      "Ri": 2,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "ste_G02_t1.6",
+      "family": "step",
+      "tuning": 1.6,
+      "geo_id": "G02",
+      "Ra": 1,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "ste_G03_t1.6",
+      "family": "step",
+      "tuning": 1.6,
+      "geo_id": "G03",
+      "Ra": 1,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.1
+    },
+    {
+      "config_id": "ste_G04_t1.6",
+      "family": "step",
+      "tuning": 1.6,
+      "geo_id": "G04",
+      "Ra": 2,
+      "Ri": 3,
+      "Wa": 0.8,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "ste_G05_t1.6",
+      "family": "step",
+      "tuning": 1.6,
+      "geo_id": "G05",
+      "Ra": 2,
+      "Ri": 4,
+      "Wa": 0.7,
+      "Wi": 0.3
+    },
+    {
+      "config_id": "ste_G06_t1.6",
+      "family": "step",
+      "tuning": 1.6,
+      "geo_id": "G06",
+      "Ra": 2,
+      "Ri": 5,
+      "Wa": 0.9,
+      "Wi": 0.2
+    },
+    {
+      "config_id": "ste_G07_t1.6",
+      "family": "step",
+      "tuning": 1.6,
+      "geo_id": "G07",
+      "Ra": 3,
+      "Ri": 4,
+      "Wa": 0.9,
+      "Wi": 0.4
+    },
+    {
+      "config_id": "ste_G08_t1.6",
+      "family": "step",
+      "tuning": 1.6,
+      "geo_id": "G08",
+      "Ra": 3,
+      "Ri": 5,
+      "Wa": 0.7,
+      "Wi": 0.3
+    }
+  ],
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+  },
+  "original_sources_sha256": {
+    "ReCALogTuringPStatesCore.cpp": "a763e73ddac60a98f2476eb827ed77f62783d26f1e33fb338f77ad4a09ee6dd7",
+    "ReCASigmoidTuringPStatesCore.cpp": "09199873a52a6be3e39bbdf1964b749f47c313d22343040fce0e302cc29692ae"
+  }
+}

@@ -1,0 +1,14 @@
+run,test_key,group,model,config,readout_param,val_accuracy,test_accuracy,purpose,test_n,activity_fraction,feature_dim
+1,pred_000,AI_NON_NESTED,ai,A5,10.0,0.86,0.844,validation_selected,500,0.40840557146072387,7840
+1,pred_001,AI_NESTED,ai,N1,10.0,0.4666666666666667,0.486,validation_selected,500,0.0,7840
+1,pred_002,LEAK,leak,A4,10.0,0.7,0.704,validation_selected,500,nan,7840
+1,pred_003,LINEAR,linear,A4,10.0,0.8366666666666667,0.834,validation_selected,500,nan,7840
+1,pred_004,RANDOM_CA,random_ca,A5,0.1,0.8766666666666667,0.88,validation_selected,500,nan,7840
+1,pred_005,IDENTITY,identity,N1,10.0,0.4666666666666667,0.486,validation_selected,500,nan,7840
+1,pred_006,RAW_LOGREG,raw_logreg,RAW,0.1,0.8666666666666667,0.868,validation_selected,500,nan,784
+1,pred_007,RAW_MLP,raw_mlp,RAW,0.0001,0.8933333333333333,0.888,validation_selected,500,nan,784
+1,pred_008,RAW_CNN,raw_cnn,RAW,0.001,0.9133333333333333,0.924,validation_selected,500,nan,784
+1,pred_009,LEAK_MATCHED,leak,A5,10.0,0.4666666666666667,0.486,prespecified_matched_control,500,nan,7840
+1,pred_010,LINEAR_MATCHED,linear,A5,10.0,0.7266666666666667,0.69,prespecified_matched_control,500,nan,7840
+1,pred_011,RANDOM_CA_MATCHED,random_ca,A5,10.0,0.8766666666666667,0.88,prespecified_matched_control,500,nan,7840
+1,pred_012,LEAK_NESTED_MATCHED,leak,N1,10.0,0.4666666666666667,0.486,prespecified_nested_equivalence_control,500,nan,7840

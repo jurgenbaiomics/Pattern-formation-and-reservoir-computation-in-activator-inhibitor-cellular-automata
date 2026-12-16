@@ -1,0 +1,119 @@
+{
+  "design_sha256": "a24d38f6f6c5afc9a3c89e13e6decebf43c27231d9a561a95ba565a768b6e0a9",
+  "profile_medoid_costs": {
+    "Ra1_Ri3_Q2": 0.001338252314814817,
+    "Ra1_Ri3_Q3": 0.0,
+    "Ra1_Ri3_Q4": 0.0,
+    "Ra2_Ri2_Q2": 0.0,
+    "Ra2_Ri2_Q3": 0.0,
+    "Ra2_Ri2_Q4": 0.0,
+    "Ra2_Ri3_Q2": 0.0,
+    "Ra2_Ri3_Q3": 0.00014467592592593004,
+    "Ra2_Ri3_Q4": 0.0,
+    "Ra3_Ri2_Q2": 0.30769863784238055,
+    "Ra3_Ri2_Q3": 0.10415653935185172,
+    "Ra3_Ri2_Q4": 0.2188151320392986,
+    "Ra3_Ri4_Q2": 0.0,
+    "Ra3_Ri4_Q3": 0.0,
+    "Ra3_Ri4_Q4": 0.0,
+    "Ra4_Ri2_Q2": 1.7222581335026914,
+    "Ra4_Ri2_Q3": 0.08917245370370369,
+    "Ra4_Ri2_Q4": 0.47347459266711067,
+    "Ra4_Ri3_Q2": 0.3515236308845322,
+    "Ra4_Ri3_Q3": 0.08463831018518513,
+    "Ra4_Ri3_Q4": 0.3809332266455307,
+    "Ra4_Ri4_Q2": 0.0,
+    "Ra4_Ri4_Q3": 0.0,
+    "Ra4_Ri4_Q4": 0.0
+  },
+  "screen_mnist_csv_sha256": "06860123ca92e448b2d79e238cb76d58856c9f60c01e0e105fa3001e1f1f169d",
+  "screen_verify_sha256": "5996eeb0dad4ced640982372e28b99cb8d8b0386d0976f69df53768806977031",
+  "screen_xbit_csv_sha256": "0e0d6bcf5696a0e596120a207d3e9915b8c98230e48161083d6bf28026f30f29",
+  "selected_config_ids": [
+    "Ra1_Ri3_Q3",
+    "Ra2_Ri2_Q2",
+    "Ra2_Ri3_Q2",
+    "Ra3_Ri2_Q3",
+    "Ra3_Ri4_Q4",
+    "Ra4_Ri2_Q2",
+    "Ra4_Ri3_Q3",
+    "Ra4_Ri4_Q4"
+  ],
+  "selected_configs": [
+    {
+      "Ra": 1,
+      "Ri": 3,
+      "Wa": 0.2,
+      "Wi": 0.6,
+      "geometry_class": "nested",
+      "id": "Ra1_Ri3_Q3",
+      "ratio": 3.0
+    },
+    {
+      "Ra": 2,
+      "Ri": 2,
+      "Wa": 0.3,
+      "Wi": 0.6,
+      "geometry_class": "nested",
+      "id": "Ra2_Ri2_Q2",
+      "ratio": 2.0
+    },
+    {
+      "Ra": 2,
+      "Ri": 3,
+      "Wa": 0.3,
+      "Wi": 0.6,
+      "geometry_class": "nested",
+      "id": "Ra2_Ri3_Q2",
+      "ratio": 2.0
+    },
+    {
+      "Ra": 3,
+      "Ri": 2,
+      "Wa": 0.2,
+      "Wi": 0.6,
+      "geometry_class": "nonnested",
+      "id": "Ra3_Ri2_Q3",
+      "ratio": 3.0
+    },
+    {
+      "Ra": 3,
+      "Ri": 4,
+      "Wa": 0.2,
+      "Wi": 0.8,
+      "geometry_class": "nested",
+      "id": "Ra3_Ri4_Q4",
+      "ratio": 4.0
+    },
+    {
+      "Ra": 4,
+      "Ri": 2,
+      "Wa": 0.3,
+      "Wi": 0.6,
+      "geometry_class": "nonnested",
+      "id": "Ra4_Ri2_Q2",
+      "ratio": 2.0
+    },
+    {
+      "Ra": 4,
+      "Ri": 3,
+      "Wa": 0.2,
+      "Wi": 0.6,
+      "geometry_class": "nonnested",
+      "id": "Ra4_Ri3_Q3",
+      "ratio": 3.0
+    },
+    {
+      "Ra": 4,
+      "Ri": 4,
+      "Wa": 0.2,
+      "Wi": 0.8,
+      "geometry_class": "nested",
+      "id": "Ra4_Ri4_Q4",
+      "ratio": 4.0
+    }
+  ],
+  "selection_method": "one representative per geometry; ratio quotas 3/3/2 (QA 1/1/0); profile-medoid minimisation; anchor Ra4_Ri2_Q2",
+  "status": "FROZEN_AFTER_SCREEN_VALIDATION_ONLY",
+  "test_used_for_selection": false
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "configurations": 96,
+  "autonomous_patterns_verified": 2304,
+  "memory_seed_readouts_verified": 480,
+  "readout_folds_per_seed": 4,
+  "raw_arrays_reanalysed_without_simulation": true,
+  "protocol_sha256": "f8cbc8aff7df1ebb52c2262e792f08057e231ae78404db168d163c0dcea10b70",
+  "raw_states_sha256": "39e9e8fc75d593c0a0386a610dba7220d8821b6691bb9a63430b296f92be33fd",
+  "raw_memory_sha256": "6627843c34cce86c6590bee0edb90e12317b9bbc2bc21917bf41fa04091eab3c",
+  "analysis_file_sha256": "4f1318a7f7b19bf2b4a7ca46e4e7f9602812da6cd810fee81eb82e52081875ec",
+  "warning": "New corrected/fixed-projection experiment, not a historical X-bit replication."
+}

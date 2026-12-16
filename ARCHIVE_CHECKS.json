@@ -1,0 +1,350 @@
+{
+  "checks": [
+    {
+      "check": "Original repository files preserved byte-for-byte",
+      "status": "PASS",
+      "detail": "11 files"
+    },
+    {
+      "check": "X-bit frozen fresh_xmem.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "X-bit frozen figure6_pilot.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "X-bit frozen figure6_exhaustive.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "X-bit grid hash",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "X-bit parallel launcher hash",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Imported FP64 figure6_fp64_results.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Imported FP64 PROTOCOL_FP64.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Full-grid archived CSV SHA-256",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Full-grid protocol SHA-256",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Full-grid row count and uniqueness",
+      "status": "PASS",
+      "detail": "756000"
+    },
+    {
+      "check": "Full-grid scope, challenge and per-row counts",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Full-grid bit-count-derived accuracies",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Full-grid mean sigmoid",
+      "status": "PASS",
+      "detail": "0.5454790147569444"
+    },
+    {
+      "check": "Full-grid mean step",
+      "status": "PASS",
+      "detail": "0.5561895032051282"
+    },
+    {
+      "check": "Full-grid provenance counts",
+      "status": "PASS",
+      "detail": "{'new_simulation_fp64': 752800, 'imported_verified_fp64': 3200}"
+    },
+    {
+      "check": "Figure 7 all 80 radius cells",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "MNIST frozen r105_core.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "MNIST frozen r105_run.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "MNIST frozen r105_verify.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "MNIST frozen r105_plot.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "MNIST frozen r105_multisize.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "MNIST frozen original_source/mnist_rc_ca_cuda_v1faithful_stable_protocolsafe.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "MNIST frozen original_source/mnist_lenet_benchmark.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "MNIST frozen original_source/mnist_logreg_mlp_baseline_.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "MNIST run design lock mnist_rc_ca_cuda_v1faithful_stable_protocolsafe.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "MNIST run design lock r105_core.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "MNIST run design lock r105_plot.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "MNIST run design lock r105_run.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "MNIST run design lock r105_verify.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "MNIST saved verification receipt",
+      "status": "PASS",
+      "detail": "OFFICIAL_MNIST"
+    },
+    {
+      "check": "MNIST five split and prediction arrays",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Cohort A PROTOCOL.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Cohort A raw_autonomous_states.npz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Cohort A raw_memory_features.npz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Cohort A configuration_results.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Cohort B R1_04_PREDECLARED_DESIGN.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Cohort B raw_autonomous_states.npz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Cohort B raw_memory_features.npz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Cohort B configuration_results.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Cohort B frozen simulation core",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Cohort B references exact cohort A",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Cohort counts in receipts",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Wide frozen five_probe_design.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Wide frozen five_probe_xbit.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Wide frozen wide_check.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Wide frozen wide_compute.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Wide frozen wide_design.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Wide frozen wide_plot.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Wide frozen wide_probe.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Wide frozen wide_select.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Wide frozen wide_selection.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Wide frozen wide_stage.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Wide frozen wide_verify.py",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Wide Figure 10 data and plot hashes",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Wide Figure 10 derived row count",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Structural sigmoid C++ hash",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Structural sigmoid final design",
+      "status": "PASS",
+      "detail": "2048 simulations represented by summary"
+    },
+    {
+      "check": "Structural sigmoid DPC_raw_bins mean and sample SD",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Structural sigmoid DNOS_raw_states mean and sample SD",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Structural sigmoid DPC_normalised mean and sample SD",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Structural sigmoid DNOS_normalised mean and sample SD",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Structural log C++ hash",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Structural log final design",
+      "status": "PASS",
+      "detail": "4096 simulations represented by summary"
+    },
+    {
+      "check": "Structural log DPC_raw_bins mean and sample SD",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Structural log DNOS_raw_states mean and sample SD",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Structural log DPC_normalised mean and sample SD",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Structural log DNOS_normalised mean and sample SD",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "All source copies match original bytes",
+      "status": "PASS",
+      "detail": "801"
+    }
+  ],
+  "scope": "Byte identity, hashes, counts and saved-data summary arithmetic; no full CA simulation or retraining."
+}

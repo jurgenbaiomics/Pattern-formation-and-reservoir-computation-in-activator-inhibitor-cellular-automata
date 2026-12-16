@@ -1,0 +1,41 @@
+{
+  "archive_sha256": "59a41b4c71e6891129c78ac93eec3e98e299495a23b1d04521d500d13ce94ae3",
+  "protocol_sha256": "5b774a9a718ef68ef2f0b52aff030ec6196f94e7c6702d46c2f86488cd8d64ff",
+  "resample_seed": 20261116,
+  "bootstrap_samples": 6000,
+  "errorbar_interpretation": "Descriptive nonparametric resampling of 450 complete radius/weight profiles, each retaining all ten seeds and all tunings/challenges. This is not a population confidence interval for the exhaustively enumerated grid.",
+  "seed_ci_interpretation": "Ten projection seeds resampled as complete blocks shared across the 450 enumerated geometries; this estimates projection-seed variation for the fixed grid.",
+  "families": {
+    "sigmoid": {
+      "n_geometries": 450,
+      "n_tunings": 16,
+      "n_trials": 288000,
+      "mean_delayed_accuracy": 0.5454790147569444,
+      "mean_immediate_accuracy": 0.814376953125,
+      "median_geometry_mean": 0.5218798828125,
+      "exact_chance_geometry_count": 174,
+      "below_chance_geometry_count": 1,
+      "max_grid_averaged_tuning": 6.0,
+      "peak_grid_mean_accuracy": 0.5512673611111112,
+      "chance_reference": 0.5
+    },
+    "step": {
+      "n_geometries": 450,
+      "n_tunings": 26,
+      "n_trials": 468000,
+      "mean_delayed_accuracy": 0.5561895032051282,
+      "mean_immediate_accuracy": 0.9876778579059831,
+      "median_geometry_mean": 0.5601231971153846,
+      "exact_chance_geometry_count": 15,
+      "below_chance_geometry_count": 0,
+      "max_grid_averaged_tuning": 0.1,
+      "peak_grid_mean_accuracy": 0.6165430555555559,
+      "chance_reference": 0.5
+    }
+  },
+  "n_rows": 756000,
+  "origin_counts": {
+    "new_simulation_fp64": 752800,
+    "imported_verified_fp64": 3200
+  }
+}

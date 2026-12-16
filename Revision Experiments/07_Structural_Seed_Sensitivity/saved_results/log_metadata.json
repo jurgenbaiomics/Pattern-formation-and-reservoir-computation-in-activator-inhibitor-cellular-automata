@@ -1,0 +1,47 @@
+{
+  "mode": "log",
+  "grid": 80,
+  "steps": 60,
+  "prob": 0.5,
+  "source_hash": "1b0df8f7af657e5432ef3bf9c66026c9bfd43b75e4dacbaad549f8ae59309554",
+  "codec_bounds": {
+    "gzip": {
+      "min": 0.0030729166666666665,
+      "max": 0.3890104166666667
+    },
+    "lzma": {
+      "min": 0.006666666666666667,
+      "max": 0.34708333333333335
+    },
+    "zlib": {
+      "min": 0.002447916666666667,
+      "max": 0.3954166666666667
+    }
+  },
+  "lambda_values": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.35,
+    1.5,
+    1.62,
+    1.7,
+    1.75,
+    1.8,
+    1.85,
+    1.9
+  ],
+  "configurations": 64,
+  "seed_ensembles": 4,
+  "metric_details": "Original notebook: PNG to RGB to gzip/lzma/zlib; 100-bin occupied-bin count; state precision 5",
+  "sd_definition": "sample SD across seeded fixed-configuration ensembles, ddof=1",
+  "interpretation_limit": "Selected subset is not original full-configuration curve.",
+  "fresh_data_only": true,
+  "original_cpp_sha256_verified": true,
+  "step_count_enforced_60": true
+}

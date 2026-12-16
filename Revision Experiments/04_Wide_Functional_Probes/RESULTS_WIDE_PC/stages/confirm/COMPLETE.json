@@ -1,0 +1,17 @@
+{
+  "config_count": 12,
+  "design_sha256": "a24d38f6f6c5afc9a3c89e13e6decebf43c27231d9a561a95ba565a768b6e0a9",
+  "did_evaluate_test": true,
+  "mnist_rows": 540,
+  "run_config_units": 60,
+  "seeds": [
+    730001,
+    730998,
+    731995,
+    732992,
+    733989
+  ],
+  "stage": "confirm",
+  "status": "UNIT_GRID_COMPLETE_NOT_YET_VERIFIED",
+  "xbit_rows": 2160
+}

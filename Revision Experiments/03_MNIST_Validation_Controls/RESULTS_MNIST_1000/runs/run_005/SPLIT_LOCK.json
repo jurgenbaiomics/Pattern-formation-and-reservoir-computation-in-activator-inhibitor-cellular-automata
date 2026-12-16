@@ -1,0 +1,8 @@
+{
+  "run": 5,
+  "run_seed": 36052,
+  "split_sha256": "bd7ec22a69b7d55d66dfa23c90397106b2daf4c40408e35ed5e0e47b12380419",
+  "test_n": 500,
+  "train_n": 1000,
+  "val_n": 300
+}

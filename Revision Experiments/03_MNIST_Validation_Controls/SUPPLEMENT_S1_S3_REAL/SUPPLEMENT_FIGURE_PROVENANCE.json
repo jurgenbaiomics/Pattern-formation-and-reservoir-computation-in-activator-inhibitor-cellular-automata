@@ -1,0 +1,39 @@
+{
+  "status": "PLOTS_COMPLETE_OFFICIAL_MNIST",
+  "publication_eligible": true,
+  "primary_output_directory": "C:\\GitHub\\UCL-Research\\Paper 2\\code\\MNIST_S1_S3_RUN\\MNIST_SUPP_S1_S3_WINDOWS\\RESULTS_MNIST_1000",
+  "additional_sample_size_directories": [],
+  "independent_runs": 5,
+  "train_n": 1000,
+  "val_n": 300,
+  "test_n": 500,
+  "design_sha256": "9cfbc19451f5260261aa157a7c30b5acc43d31cc15f611c1f5b4ada9585a08f0",
+  "code_sha256": "57a7c4c43a42560449068464891eebf19251ee29f7f0808ca170de4ad5dd960e",
+  "source_input_sha256": {
+    "C:\\GitHub\\UCL-Research\\Paper 2\\code\\MNIST_S1_S3_RUN\\MNIST_SUPP_S1_S3_WINDOWS\\RESULTS_MNIST_1000\\runs\\run_001\\validation_grid.csv": "3424c7e577c1bfe597a9fa2f9e3bf824b248f674090fc177e464c05510bcffb5",
+    "C:\\GitHub\\UCL-Research\\Paper 2\\code\\MNIST_S1_S3_RUN\\MNIST_SUPP_S1_S3_WINDOWS\\RESULTS_MNIST_1000\\runs\\run_001\\test_scores.csv": "2976f5b791688e5b16bbfa973566d84c52ef2f1a49478b1e13f6b7e7690b71fd",
+    "C:\\GitHub\\UCL-Research\\Paper 2\\code\\MNIST_S1_S3_RUN\\MNIST_SUPP_S1_S3_WINDOWS\\RESULTS_MNIST_1000\\runs\\run_001\\SELECTION_LOCK.json": "5aafd9e4912e14ef5a35dc24fe0171d7b23f50dcb6626c371ecedcbcdbcbe97f",
+    "C:\\GitHub\\UCL-Research\\Paper 2\\code\\MNIST_S1_S3_RUN\\MNIST_SUPP_S1_S3_WINDOWS\\RESULTS_MNIST_1000\\runs\\run_002\\validation_grid.csv": "c41480a76262099a11f340dfd80a78130c97604dc0d5ad97449f8297eb219500",
+    "C:\\GitHub\\UCL-Research\\Paper 2\\code\\MNIST_S1_S3_RUN\\MNIST_SUPP_S1_S3_WINDOWS\\RESULTS_MNIST_1000\\runs\\run_002\\test_scores.csv": "64cdde268d78c3380b024997971314ad5f3225a5b38b268f25a37b22143bd8d5",
+    "C:\\GitHub\\UCL-Research\\Paper 2\\code\\MNIST_S1_S3_RUN\\MNIST_SUPP_S1_S3_WINDOWS\\RESULTS_MNIST_1000\\runs\\run_002\\SELECTION_LOCK.json": "9e35d412083907d0dca2dcc36af9e874b2e625ca6f628c7a1a5fe0ebc6a7c29b",
+    "C:\\GitHub\\UCL-Research\\Paper 2\\code\\MNIST_S1_S3_RUN\\MNIST_SUPP_S1_S3_WINDOWS\\RESULTS_MNIST_1000\\runs\\run_003\\validation_grid.csv": "5306dc6c07762f67e4bab28765a51c687a776bdb897016f8cf8f31d86ea4ec33",
+    "C:\\GitHub\\UCL-Research\\Paper 2\\code\\MNIST_S1_S3_RUN\\MNIST_SUPP_S1_S3_WINDOWS\\RESULTS_MNIST_1000\\runs\\run_003\\test_scores.csv": "11834df9422898ae5dccb592bffd5a01b4d29cf28b8e0b89832538ef98821b93",
+    "C:\\GitHub\\UCL-Research\\Paper 2\\code\\MNIST_S1_S3_RUN\\MNIST_SUPP_S1_S3_WINDOWS\\RESULTS_MNIST_1000\\runs\\run_003\\SELECTION_LOCK.json": "4982182cdf50c76cc219ad38b0d31cb27bb98a3878784d1d01c0e4bf7b9c8403",
+    "C:\\GitHub\\UCL-Research\\Paper 2\\code\\MNIST_S1_S3_RUN\\MNIST_SUPP_S1_S3_WINDOWS\\RESULTS_MNIST_1000\\runs\\run_004\\validation_grid.csv": "0d2503c97b017dfe20b92f89379d7b6f953a79b66e7d64210984784ca60e5c06",
+    "C:\\GitHub\\UCL-Research\\Paper 2\\code\\MNIST_S1_S3_RUN\\MNIST_SUPP_S1_S3_WINDOWS\\RESULTS_MNIST_1000\\runs\\run_004\\test_scores.csv": "4e36bc8f11845aef3ea743867363de043c37d92db83572b19e803e2ee3b47651",
+    "C:\\GitHub\\UCL-Research\\Paper 2\\code\\MNIST_S1_S3_RUN\\MNIST_SUPP_S1_S3_WINDOWS\\RESULTS_MNIST_1000\\runs\\run_004\\SELECTION_LOCK.json": "aabcf26af0b73c875db47c83cd134d8ad7cfe804af38fbda12700076f0012497",
+    "C:\\GitHub\\UCL-Research\\Paper 2\\code\\MNIST_S1_S3_RUN\\MNIST_SUPP_S1_S3_WINDOWS\\RESULTS_MNIST_1000\\runs\\run_005\\validation_grid.csv": "3acb0668bfdb30446ce1b6a3fb56c41cc043b6ede3573b50ca27326c0acd5d1b",
+    "C:\\GitHub\\UCL-Research\\Paper 2\\code\\MNIST_S1_S3_RUN\\MNIST_SUPP_S1_S3_WINDOWS\\RESULTS_MNIST_1000\\runs\\run_005\\test_scores.csv": "64062cd1a0f2dc7ecfcfb3a5afaa0ccd5ce1c1594012751ea7918e9bb17a4cb1",
+    "C:\\GitHub\\UCL-Research\\Paper 2\\code\\MNIST_S1_S3_RUN\\MNIST_SUPP_S1_S3_WINDOWS\\RESULTS_MNIST_1000\\runs\\run_005\\SELECTION_LOCK.json": "e8c6ff055f1dc9ff28376fb01d363abcb59afb206bcf69e0d755cd233aebd292"
+  },
+  "plots": [
+    "Figure_S1_validation_selected_accuracy.pdf",
+    "Figure_S2_matched_mechanistic_controls.pdf",
+    "Figure_S3_validation_robustness_and_activity.pdf"
+  ],
+  "interval_definition": "95% percentile bootstrap of run-level means, 8000 draws; descriptive, not independent-image CI",
+  "selection_rule": "test labels never used to choose configurations, controls or readout penalties",
+  "control_rule": "paired at selected AI geometry/config/readout penalty, matched feature width",
+  "activity_definition": "fraction of positive local balance B>0 during training trajectories",
+  "warning": "Real MNIST but paper conclusions require author review; five runs have limited precision."
+}

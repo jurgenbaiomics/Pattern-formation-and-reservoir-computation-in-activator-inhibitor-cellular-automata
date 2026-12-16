@@ -1,0 +1,14 @@
+{
+  "config_count": 24,
+  "design_sha256": "a24d38f6f6c5afc9a3c89e13e6decebf43c27231d9a561a95ba565a768b6e0a9",
+  "did_evaluate_test": false,
+  "mnist_rows": 432,
+  "run_config_units": 48,
+  "seeds": [
+    510001,
+    510998
+  ],
+  "stage": "screen",
+  "status": "UNIT_GRID_COMPLETE_NOT_YET_VERIFIED",
+  "xbit_rows": 1728
+}

@@ -1,0 +1,20 @@
+{
+  "result": "PASS_SUMMARY_AUDIT",
+  "n_rows": 3840,
+  "sha256_verified": "6bf481f240271184cccab4f474fcda678b78581ddcd845a8d1e3eaf65ef778a8",
+  "n_families": 2,
+  "n_challenges": 4,
+  "n_tuning_per_family": 6,
+  "n_geometries": 8,
+  "n_seeds": 10,
+  "n_bootstrap_draws": 20000,
+  "means_delayed": {
+    "sigmoid": 0.5752506510416666,
+    "step": 0.5699641927083334
+  },
+  "means_immediate": {
+    "sigmoid": 0.9204036458333333,
+    "step": 0.97060546875
+  },
+  "source_raw_npz_included_in_uploaded_zip": false
+}

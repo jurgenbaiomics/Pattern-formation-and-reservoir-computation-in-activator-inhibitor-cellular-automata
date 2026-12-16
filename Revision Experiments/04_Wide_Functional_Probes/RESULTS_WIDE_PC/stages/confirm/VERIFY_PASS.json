@@ -1,0 +1,26 @@
+{
+  "configurations": 12,
+  "data_file_hashes": {
+    "mnist": "f24e64f22b79b48b657eb06862b755ef55f21b6ea0ffd7d320907b0730bb9da2",
+    "xbit": "e2122d46e55211740a8a20f807ecc73d703a017cf801aeca121ac1e21d94b020"
+  },
+  "design_sha256": "a24d38f6f6c5afc9a3c89e13e6decebf43c27231d9a561a95ba565a768b6e0a9",
+  "lambda_levels": 9,
+  "limitations": [
+    "The 24+12 spatial parameter settings form a stratified design, not a probability sample of all possible cellular systems.",
+    "X-bit uses corrected input overwrite and episode resets, not historical executable/weighted score.",
+    "Screening X-bit uses four-fold held-out episode readouts, not an untouched new episode population.",
+    "MNIST test may have overlapping images across different seeded draws, and tests all predeclared settings rather than tuning to the test.",
+    "Stage B is selected after Stage A validation data; Stage C uses unscreened geometries and distinct seeds.",
+    "Ridge weights are refitted at every parameter setting; functional decodability is measured, not a fixed trained sensor.",
+    "No mechanistic criticality, universal optimum, prephenotypic precedence or advantage over another CA architecture is established."
+  ],
+  "mnist_accuracy_rows_replayed": 540,
+  "publication_eligible": true,
+  "runs": 5,
+  "stage": "confirm",
+  "status": "PASS",
+  "test_selected": false,
+  "validation_only": false,
+  "xbit_readouts_replayed": 6480
+}

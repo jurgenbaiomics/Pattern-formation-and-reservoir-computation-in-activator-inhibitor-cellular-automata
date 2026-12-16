@@ -1,0 +1,43 @@
+{
+  "status": "FROZEN_CHECKS_PASS",
+  "original_core_sha256": "55e072328ab8c501a302e357b58eaae8b3cdfcd8b4f4fbab419d73373a3d2543",
+  "old_memory_seeds": [
+    1101,
+    1103,
+    1109,
+    1117,
+    1123
+  ],
+  "independent_new_memory_seeds": [
+    2201,
+    2203,
+    2207,
+    2213,
+    2221,
+    2237,
+    2243,
+    2251,
+    2267,
+    2281
+  ],
+  "changed_protocol_fields": [
+    "autonomous_seed",
+    "input_mask_seed",
+    "memory_seeds"
+  ],
+  "number_configs": 96
+}
+completed 16/96 configs (5.4 s)
+completed 32/96 configs (10.7 s)
+completed 48/96 configs (16.0 s)
+completed 64/96 configs (20.3 s)
+completed 80/96 configs (24.6 s)
+completed 96/96 configs (28.9 s)
+PASS: 96 configurations, 2304 autonomous patterns, 960 memory seed results; 42.1 sec
+Primary correlations:
+ family          metric  spearman_marginal  spearman_within_tuning  p_exact_geometry_cluster_within_tuning  primary_holm_p_four_tests  spearman_within_geometry  p_exact_tuning_cluster_within_geometry
+sigmoid         DNOS_p7           0.881007                0.805502                                0.003869                   0.011607                  0.558980                                0.012500
+sigmoid DPC_three_codec           0.912955                0.861186                                0.000595                   0.002381                  0.627614                                0.001389
+   step         DNOS_p7           0.538946                0.552208                                0.013988                   0.027976                  0.131020                                0.712500
+   step DPC_three_codec           0.569223                0.608916                                0.021627                   0.027976                 -0.313926                                0.320833
+R1-04 INDEPENDENT-SEED SIMULATION COMPLETE; run verify04.py and analyze04.py

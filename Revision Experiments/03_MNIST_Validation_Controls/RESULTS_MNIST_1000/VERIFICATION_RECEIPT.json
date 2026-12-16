@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "release": "MNIST-R1-05/1.0",
+  "data_type": "OFFICIAL_MNIST",
+  "independent_runs_verified": 5,
+  "selected_test_evaluations_verified": 65,
+  "validation_grid_rows_verified": 360,
+  "all_test_metrics_reconstructed_from_predictions": true,
+  "all_test_evaluations_validation_selected_or_prespecified_matched_controls": true,
+  "original_source_sha256": "4b42f379fafddf2fabe2ca284b8f019486db24bdd9767a54642cc7643eba6f67",
+  "design_sha256": "9cfbc19451f5260261aa157a7c30b5acc43d31cc15f611c1f5b4ada9585a08f0",
+  "caution": "Official MNIST split verified; still requires scientific review and manuscript claim audit."
+}

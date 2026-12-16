@@ -1,0 +1,8 @@
+{
+  "data_type": "OFFICIAL_MNIST",
+  "images_sha256": "5b92582eb909c82a9bfefcd44acbe9233be3eb5b419a44cf211022ad2bf4bf96",
+  "labels_sha256": "818800b46032126b329f9306cb69a6842cc53ea30318374769bb6f46cc861467",
+  "n_images": 70000,
+  "n_train_pool": 60000,
+  "source": "OpenML mnist_784 version=1; first 60000 official train, final 10000 official test"
+}

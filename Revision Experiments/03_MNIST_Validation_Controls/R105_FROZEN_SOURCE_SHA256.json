@@ -1,0 +1,10 @@
+{
+  "r105_core.py": "12a67248c4d775081cee01504dd98a007c6a5368e14c09af00472641bc673040",
+  "r105_run.py": "e6bc75ff160d961573dedef77b1558ddb94be08a917a9e29143c264830a9862f",
+  "r105_verify.py": "0296c7eed4fa257ea29edbec6d965ab5a4d01b0a5663cd489834656e225c60e1",
+  "r105_plot.py": "1aee644d21348327cbc2cdce62b332c55e6711bbd52fe251ff116e70ad5319b2",
+  "r105_multisize.py": "01f6875ec33126d3600cb0929796bc7d58974aab2c5276c980bcaaf9fd5424dd",
+  "original_source/mnist_rc_ca_cuda_v1faithful_stable_protocolsafe.py": "4b42f379fafddf2fabe2ca284b8f019486db24bdd9767a54642cc7643eba6f67",
+  "original_source/mnist_lenet_benchmark.py": "849ce45c4d4903bebf95c4648cb7185a1a04234f5bfed5b41aa7ddbd77be7af2",
+  "original_source/mnist_logreg_mlp_baseline_.py": "8cc096a65f8194ad01c330eeb06375072814f8d1a073766076adf20563dfca12"
+}

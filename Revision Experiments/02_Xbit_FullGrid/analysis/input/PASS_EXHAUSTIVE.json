@@ -1,0 +1,8 @@
+{
+  "status": "PASS_COMPLETE",
+  "version": "FIGURE6-EXHAUSTIVE-20261115-FP64-v1",
+  "rows": 756000,
+  "grid_sha256": "93bc97bd251809d150acef6804264224371c452237735fca87a9468e1c8e00e6",
+  "db_sha256": "d23e929d87c3711c1a1f7c1bcf0db0bd2545070994b8fdeb8bcc531e73fc32df",
+  "origin_note": "Per-bit predictions saved compactly; frozen CA, masks, and FP64 readout"
+}

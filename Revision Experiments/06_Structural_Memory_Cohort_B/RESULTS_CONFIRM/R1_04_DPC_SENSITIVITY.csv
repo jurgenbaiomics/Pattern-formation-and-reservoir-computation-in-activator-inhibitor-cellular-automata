@@ -1,0 +1,23 @@
+family,variant,n_bins,pool,codecs,spearman_within_tuning,spearman_within_geometry,n_configs,interpretation
+sigmoid,rgb_three_family_b100,100,family,gzip+lzma+zlib,0.8611858767734205,0.6276138642222859,48,descriptive sensitivity only; not multiplicity-adjusted new hypothesis test
+step,rgb_three_family_b100,100,family,gzip+lzma+zlib,0.6089159016443344,-0.3139260636615496,48,descriptive sensitivity only; not multiplicity-adjusted new hypothesis test
+sigmoid,rgb_gzip_family_b100,100,family,gzip,0.8723100950501684,0.6510330413098466,48,descriptive sensitivity only; not multiplicity-adjusted new hypothesis test
+step,rgb_gzip_family_b100,100,family,gzip,0.6048965545616213,-0.3503101395903299,48,descriptive sensitivity only; not multiplicity-adjusted new hypothesis test
+sigmoid,rgb_lzma_family_b100,100,family,lzma,0.8339813631569425,0.4433748792086848,48,descriptive sensitivity only; not multiplicity-adjusted new hypothesis test
+step,rgb_lzma_family_b100,100,family,lzma,0.6005434582621305,-0.30315866005710357,48,descriptive sensitivity only; not multiplicity-adjusted new hypothesis test
+sigmoid,rgb_zlib_family_b100,100,family,zlib,0.8548238297314389,0.6489577515679358,48,descriptive sensitivity only; not multiplicity-adjusted new hypothesis test
+step,rgb_zlib_family_b100,100,family,zlib,0.6180090460418941,-0.28494405827452846,48,descriptive sensitivity only; not multiplicity-adjusted new hypothesis test
+sigmoid,rgb_three_family_b50,50,family,gzip+lzma+zlib,0.8526645029171002,0.6278396906333201,48,descriptive sensitivity only; not multiplicity-adjusted new hypothesis test
+step,rgb_three_family_b50,50,family,gzip+lzma+zlib,0.589299336460548,-0.3693942948071697,48,descriptive sensitivity only; not multiplicity-adjusted new hypothesis test
+sigmoid,rgb_three_family_b200,200,family,gzip+lzma+zlib,0.8551855378992553,0.6304391420272638,48,descriptive sensitivity only; not multiplicity-adjusted new hypothesis test
+step,rgb_three_family_b200,200,family,gzip+lzma+zlib,0.6509139843249335,-0.2824093277455121,48,descriptive sensitivity only; not multiplicity-adjusted new hypothesis test
+sigmoid,rgb_three_combined_b100,100,combined,gzip+lzma+zlib,0.8611858767734205,0.6276138642222859,48,descriptive sensitivity only; not multiplicity-adjusted new hypothesis test
+step,rgb_three_combined_b100,100,combined,gzip+lzma+zlib,0.5957088969456015,-0.34412247412646907,48,descriptive sensitivity only; not multiplicity-adjusted new hypothesis test
+sigmoid,rgb_three_ref_R1_03_b100,100,reference_family,gzip+lzma+zlib,0.8477681726743869,0.6345013450243618,48,descriptive sensitivity only; not multiplicity-adjusted new hypothesis test
+step,rgb_three_ref_R1_03_b100,100,reference_family,gzip+lzma+zlib,0.6052474904714961,-0.32398582538244336,48,descriptive sensitivity only; not multiplicity-adjusted new hypothesis test
+sigmoid,rgb_three_trim_1_99_b100,100,trimmed_family,gzip+lzma+zlib,0.845639409688415,0.6147015020974669,48,descriptive sensitivity only; not multiplicity-adjusted new hypothesis test
+step,rgb_three_trim_1_99_b100,100,trimmed_family,gzip+lzma+zlib,0.6661054027851856,-0.2988812857316179,48,descriptive sensitivity only; not multiplicity-adjusted new hypothesis test
+sigmoid,grayscale_three_family_b100,100,family,gray_gzip+gray_lzma+gray_zlib,0.8493623986552696,0.6242122159895518,48,descriptive sensitivity only; not multiplicity-adjusted new hypothesis test
+step,grayscale_three_family_b100,100,family,gray_gzip+gray_lzma+gray_zlib,0.6139932134984133,-0.38876343559371274,48,descriptive sensitivity only; not multiplicity-adjusted new hypothesis test
+sigmoid,rgb_four_codec_family_b100,100,family,gzip+lzma+zlib+rgb_bz2,0.8642233841849265,0.635251654561823,48,descriptive sensitivity only; not multiplicity-adjusted new hypothesis test
+step,rgb_four_codec_family_b100,100,family,gzip+lzma+zlib+rgb_bz2,0.6160950021040971,-0.30434196791421436,48,descriptive sensitivity only; not multiplicity-adjusted new hypothesis test

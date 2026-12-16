@@ -1,0 +1,177 @@
+{
+  "version": "FIGURE6-EXHAUSTIVE-20261115-FP64-v1",
+  "group_count": 75600,
+  "row_count": 756000,
+  "scope": "FULL_DECLARED_GRID",
+  "max_groups": null,
+  "full_grid": {
+    "grid_status": "Documented full historical spatial/coupling domain; reconstructed, explicitly specified family tuning samples (not recovered original launch increments)",
+    "spatial_parameters": {
+      "Ra": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "Ri": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "weights_tenths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "require_Ra_less_than_Ri": true,
+      "require_Wa_greater_than_Wi": true
+    },
+    "family_tunings": {
+      "sigmoid": [
+        0.75,
+        1.0,
+        1.5,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        5.5,
+        6.0,
+        7.5,
+        10.0,
+        12.5,
+        15.0,
+        20.0,
+        25.0,
+        30.0
+      ],
+      "step": [
+        0.1,
+        0.2,
+        0.3,
+        0.35,
+        0.4,
+        0.5,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.825,
+        0.85,
+        0.875,
+        0.9,
+        0.925,
+        0.95,
+        0.975,
+        1.0,
+        1.025,
+        1.05,
+        1.1,
+        1.2,
+        1.25,
+        1.3,
+        1.4
+      ]
+    },
+    "challenges": [
+      {
+        "horizon": 20,
+        "write_percentage": 30
+      },
+      {
+        "horizon": 20,
+        "write_percentage": 60
+      },
+      {
+        "horizon": 60,
+        "write_percentage": 30
+      },
+      {
+        "horizon": 60,
+        "write_percentage": 60
+      }
+    ],
+    "input_projection_seeds": [
+      33001,
+      33002,
+      33003,
+      33004,
+      33005,
+      33006,
+      33007,
+      33008,
+      33009,
+      33010
+    ],
+    "scientific_note": "Reconstructed complete exploratory parameter survey with independently verified corrected X-bit decoding, not exact reconstruction of unrecovered historical Wd calculation. A full-range spatial survey is not automatically a population-random sample."
+  },
+  "core_protocol": {
+    "side": 24,
+    "input_bit_count": 5,
+    "distractor_count": 19,
+    "reservoir_updates_per_token": 2,
+    "injection_fraction": 0.4,
+    "pooled_block": 3,
+    "alpha_ridge": 10.0,
+    "memory_seeds": [
+      33001,
+      33002,
+      33003,
+      33004,
+      33005,
+      33006,
+      33007,
+      33008,
+      33009,
+      33010
+    ],
+    "autonomous_replicates": 24,
+    "autonomous_seed": 40211,
+    "input_mask_seed": 7611,
+    "input_projection": "fixed_per_seed_across_tokens_and_episodes",
+    "fold_seed": 90311,
+    "cv_folds": 4,
+    "dnos_legacy_p": 7,
+    "dnos_alt_bins": 100,
+    "dpc_bins": 100,
+    "permutation_seed": 70971,
+    "permutations": 2000,
+    "constant_state_norm": "zero_if_out_of_range_constant",
+    "snapshot": "independent_autonomous_final_state",
+    "dpc_bytes": "observed_uint8_RGB_triplicated (NOT historical PNG renderer)",
+    "primary_outcome": "fourfold_heldout_bit_accuracy",
+    "secondary_outcome": "immediate_bit_decoding_positive_control",
+    "primary_metrics": [
+      "DNOS_p7",
+      "DPC_three_codec"
+    ]
+  },
+  "source_sha256": {
+    "fresh_xmem.py": "55e072328ab8c501a302e357b58eaae8b3cdfcd8b4f4fbab419d73373a3d2543",
+    "figure6_pilot.py": "b2389aeb00c98498cf0e7b1f709b61cde27c5cd922bebb1de0d3b6ec2fe4beeb",
+    "figure6_exhaustive.py": "5c7d891a0769ef0d8b320e06912441e09c06dbdfc086e709fb3ad01aff0c9856"
+  },
+  "grid_sha256": "93bc97bd251809d150acef6804264224371c452237735fca87a9468e1c8e00e6",
+  "source_fp64": {
+    "path": "C:\\GitHub\\UCL-Research\\Paper 2\\code\\Figure6_Full_Run_20261115\\FIGURE6_FULL_DATA_FP64",
+    "csv_sha256": "6bf481f240271184cccab4f474fcda678b78581ddcd845a8d1e3eaf65ef778a8",
+    "protocol_sha256": "31d5aabc8384bef49031c4b9b8682fc7b9d8d10ceea70b46e097b02a34d6be06",
+    "source_rows": 3840
+  },
+  "interpretation": "Corrected five-bit held-out accuracy, NOT archival Wd; tuning lists declared but not verified as original launch ticks",
+  "raw_data_policy": "Store per-bit predictions in SQLite; regenerate CA features using deterministic masks, frozen code and protocol",
+  "software": {
+    "python": "3.12.9 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:49:16) [MSC v.1929 64 bit (AMD64)]",
+    "numpy": "2.0.2",
+    "platform": "Windows-11-10.0.26200-SP0"
+  }
+}

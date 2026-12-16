@@ -1,0 +1,499 @@
+{
+  "code_hashes": {
+    "five_probe_design.py": "d7e498f0e4ea26c52a0299ee672711402a079d60f961fbce695e0c0b6d99ef7f",
+    "five_probe_xbit.py": "2c201392e727cabe5c38e629a76591db0810be8af4544acc401eabbb1bc37121",
+    "wide_check.py": "6c5638c88c8af491919ae999e6d5da79b473f4a48fd886413b79a25c4cc58f45",
+    "wide_compute.py": "25a6a62c4a4b37297ebc115cc70d09ef66cfd737f4d4b006e2dc1c5bc088bb18",
+    "wide_design.py": "ebe3716f775c4cbf6d00a69a1a88950b4bf0ff0c648b3ce24bef87d0d0906052",
+    "wide_plot.py": "65819ca8b3435803e684bc915e2d7a569f79c5fc560fa8252f50e71e3c6077dd",
+    "wide_probe.py": "19ee6248fee3534e80db0b6bc821249418f83f2bb5a4b801b3ddf108255b538d",
+    "wide_select.py": "a7b8c12d4831f26b9701e7f53eaf72b86761448a7902c232efb9e694a93cd3f9",
+    "wide_selection.py": "05a2122ec67a9338680173ad677f4bbb6cbac1fc07bdbf06e90c444ffec94d1a",
+    "wide_stage.py": "6060fb1b7ce09344372c4ebd12a4124d980e36e507b38e470fc7de12914c11bc",
+    "wide_verify.py": "173d9860af81bd963e4be9c9156562d2880711d7a30a39c1d2e75fd8e9e993c4"
+  },
+  "design": {
+    "confirmation_configs": [
+      {
+        "Ra": 2,
+        "Ri": 5,
+        "Wa": 0.3,
+        "Wi": 0.6,
+        "geometry_class": "nested",
+        "id": "Ra2_Ri5_Q2",
+        "ratio": 2.0
+      },
+      {
+        "Ra": 2,
+        "Ri": 5,
+        "Wa": 0.2,
+        "Wi": 0.6,
+        "geometry_class": "nested",
+        "id": "Ra2_Ri5_Q3",
+        "ratio": 3.0
+      },
+      {
+        "Ra": 2,
+        "Ri": 5,
+        "Wa": 0.2,
+        "Wi": 0.8,
+        "geometry_class": "nested",
+        "id": "Ra2_Ri5_Q4",
+        "ratio": 4.0
+      },
+      {
+        "Ra": 5,
+        "Ri": 2,
+        "Wa": 0.3,
+        "Wi": 0.6,
+        "geometry_class": "nonnested",
+        "id": "Ra5_Ri2_Q2",
+        "ratio": 2.0
+      },
+      {
+        "Ra": 5,
+        "Ri": 2,
+        "Wa": 0.2,
+        "Wi": 0.6,
+        "geometry_class": "nonnested",
+        "id": "Ra5_Ri2_Q3",
+        "ratio": 3.0
+      },
+      {
+        "Ra": 5,
+        "Ri": 2,
+        "Wa": 0.2,
+        "Wi": 0.8,
+        "geometry_class": "nonnested",
+        "id": "Ra5_Ri2_Q4",
+        "ratio": 4.0
+      },
+      {
+        "Ra": 5,
+        "Ri": 4,
+        "Wa": 0.3,
+        "Wi": 0.6,
+        "geometry_class": "nonnested",
+        "id": "Ra5_Ri4_Q2",
+        "ratio": 2.0
+      },
+      {
+        "Ra": 5,
+        "Ri": 4,
+        "Wa": 0.2,
+        "Wi": 0.6,
+        "geometry_class": "nonnested",
+        "id": "Ra5_Ri4_Q3",
+        "ratio": 3.0
+      },
+      {
+        "Ra": 5,
+        "Ri": 4,
+        "Wa": 0.2,
+        "Wi": 0.8,
+        "geometry_class": "nonnested",
+        "id": "Ra5_Ri4_Q4",
+        "ratio": 4.0
+      },
+      {
+        "Ra": 5,
+        "Ri": 5,
+        "Wa": 0.3,
+        "Wi": 0.6,
+        "geometry_class": "nested",
+        "id": "Ra5_Ri5_Q2",
+        "ratio": 2.0
+      },
+      {
+        "Ra": 5,
+        "Ri": 5,
+        "Wa": 0.2,
+        "Wi": 0.6,
+        "geometry_class": "nested",
+        "id": "Ra5_Ri5_Q3",
+        "ratio": 3.0
+      },
+      {
+        "Ra": 5,
+        "Ri": 5,
+        "Wa": 0.2,
+        "Wi": 0.8,
+        "geometry_class": "nested",
+        "id": "Ra5_Ri5_Q4",
+        "ratio": 4.0
+      }
+    ],
+    "device": "cuda",
+    "interpretation_limits": [
+      "The 24+12 spatial parameter settings form a stratified design, not a probability sample of all possible cellular systems.",
+      "X-bit uses corrected input overwrite and episode resets, not historical executable/weighted score.",
+      "Screening X-bit uses four-fold held-out episode readouts, not an untouched new episode population.",
+      "MNIST test may have overlapping images across different seeded draws, and tests all predeclared settings rather than tuning to the test.",
+      "Stage B is selected after Stage A validation data; Stage C uses unscreened geometries and distinct seeds.",
+      "Ridge weights are refitted at every parameter setting; functional decodability is measured, not a fixed trained sensor.",
+      "No mechanistic criticality, universal optimum, prephenotypic precedence or advantage over another CA architecture is established."
+    ],
+    "mnist": {
+      "alpha": 10.0,
+      "data_npz": null,
+      "final_test": 2000,
+      "final_train": 1600,
+      "final_val": 400,
+      "iterations": 5,
+      "ld": 28,
+      "pool": 2,
+      "rep": 1,
+      "screen_train": 500,
+      "screen_val": 200
+    },
+    "mode": "OFFICIAL_MNIST",
+    "question": "Within one activator-inhibitor model family, how do four temporal-memory challenges and MNIST respond to relaxation across diverse spatial coupling settings?",
+    "ratio_target": {
+      "2.0": 3,
+      "3.0": 3,
+      "4.0": 2
+    },
+    "reference_lambda": 0.8,
+    "release": "PAPER2-WIDE-FIVE-PROBE/1.0",
+    "screen_configs": [
+      {
+        "Ra": 1,
+        "Ri": 3,
+        "Wa": 0.3,
+        "Wi": 0.6,
+        "geometry_class": "nested",
+        "id": "Ra1_Ri3_Q2",
+        "ratio": 2.0
+      },
+      {
+        "Ra": 1,
+        "Ri": 3,
+        "Wa": 0.2,
+        "Wi": 0.6,
+        "geometry_class": "nested",
+        "id": "Ra1_Ri3_Q3",
+        "ratio": 3.0
+      },
+      {
+        "Ra": 1,
+        "Ri": 3,
+        "Wa": 0.2,
+        "Wi": 0.8,
+        "geometry_class": "nested",
+        "id": "Ra1_Ri3_Q4",
+        "ratio": 4.0
+      },
+      {
+        "Ra": 2,
+        "Ri": 2,
+        "Wa": 0.3,
+        "Wi": 0.6,
+        "geometry_class": "nested",
+        "id": "Ra2_Ri2_Q2",
+        "ratio": 2.0
+      },
+      {
+        "Ra": 2,
+        "Ri": 2,
+        "Wa": 0.2,
+        "Wi": 0.6,
+        "geometry_class": "nested",
+        "id": "Ra2_Ri2_Q3",
+        "ratio": 3.0
+      },
+      {
+        "Ra": 2,
+        "Ri": 2,
+        "Wa": 0.2,
+        "Wi": 0.8,
+        "geometry_class": "nested",
+        "id": "Ra2_Ri2_Q4",
+        "ratio": 4.0
+      },
+      {
+        "Ra": 2,
+        "Ri": 3,
+        "Wa": 0.3,
+        "Wi": 0.6,
+        "geometry_class": "nested",
+        "id": "Ra2_Ri3_Q2",
+        "ratio": 2.0
+      },
+      {
+        "Ra": 2,
+        "Ri": 3,
+        "Wa": 0.2,
+        "Wi": 0.6,
+        "geometry_class": "nested",
+        "id": "Ra2_Ri3_Q3",
+        "ratio": 3.0
+      },
+      {
+        "Ra": 2,
+        "Ri": 3,
+        "Wa": 0.2,
+        "Wi": 0.8,
+        "geometry_class": "nested",
+        "id": "Ra2_Ri3_Q4",
+        "ratio": 4.0
+      },
+      {
+        "Ra": 3,
+        "Ri": 2,
+        "Wa": 0.3,
+        "Wi": 0.6,
+        "geometry_class": "nonnested",
+        "id": "Ra3_Ri2_Q2",
+        "ratio": 2.0
+      },
+      {
+        "Ra": 3,
+        "Ri": 2,
+        "Wa": 0.2,
+        "Wi": 0.6,
+        "geometry_class": "nonnested",
+        "id": "Ra3_Ri2_Q3",
+        "ratio": 3.0
+      },
+      {
+        "Ra": 3,
+        "Ri": 2,
+        "Wa": 0.2,
+        "Wi": 0.8,
+        "geometry_class": "nonnested",
+        "id": "Ra3_Ri2_Q4",
+        "ratio": 4.0
+      },
+      {
+        "Ra": 3,
+        "Ri": 4,
+        "Wa": 0.3,
+        "Wi": 0.6,
+        "geometry_class": "nested",
+        "id": "Ra3_Ri4_Q2",
+        "ratio": 2.0
+      },
+      {
+        "Ra": 3,
+        "Ri": 4,
+        "Wa": 0.2,
+        "Wi": 0.6,
+        "geometry_class": "nested",
+        "id": "Ra3_Ri4_Q3",
+        "ratio": 3.0
+      },
+      {
+        "Ra": 3,
+        "Ri": 4,
+        "Wa": 0.2,
+        "Wi": 0.8,
+        "geometry_class": "nested",
+        "id": "Ra3_Ri4_Q4",
+        "ratio": 4.0
+      },
+      {
+        "Ra": 4,
+        "Ri": 2,
+        "Wa": 0.3,
+        "Wi": 0.6,
+        "geometry_class": "nonnested",
+        "id": "Ra4_Ri2_Q2",
+        "ratio": 2.0
+      },
+      {
+        "Ra": 4,
+        "Ri": 2,
+        "Wa": 0.2,
+        "Wi": 0.6,
+        "geometry_class": "nonnested",
+        "id": "Ra4_Ri2_Q3",
+        "ratio": 3.0
+      },
+      {
+        "Ra": 4,
+        "Ri": 2,
+        "Wa": 0.2,
+        "Wi": 0.8,
+        "geometry_class": "nonnested",
+        "id": "Ra4_Ri2_Q4",
+        "ratio": 4.0
+      },
+      {
+        "Ra": 4,
+        "Ri": 3,
+        "Wa": 0.3,
+        "Wi": 0.6,
+        "geometry_class": "nonnested",
+        "id": "Ra4_Ri3_Q2",
+        "ratio": 2.0
+      },
+      {
+        "Ra": 4,
+        "Ri": 3,
+        "Wa": 0.2,
+        "Wi": 0.6,
+        "geometry_class": "nonnested",
+        "id": "Ra4_Ri3_Q3",
+        "ratio": 3.0
+      },
+      {
+        "Ra": 4,
+        "Ri": 3,
+        "Wa": 0.2,
+        "Wi": 0.8,
+        "geometry_class": "nonnested",
+        "id": "Ra4_Ri3_Q4",
+        "ratio": 4.0
+      },
+      {
+        "Ra": 4,
+        "Ri": 4,
+        "Wa": 0.3,
+        "Wi": 0.6,
+        "geometry_class": "nested",
+        "id": "Ra4_Ri4_Q2",
+        "ratio": 2.0
+      },
+      {
+        "Ra": 4,
+        "Ri": 4,
+        "Wa": 0.2,
+        "Wi": 0.6,
+        "geometry_class": "nested",
+        "id": "Ra4_Ri4_Q3",
+        "ratio": 3.0
+      },
+      {
+        "Ra": 4,
+        "Ri": 4,
+        "Wa": 0.2,
+        "Wi": 0.8,
+        "geometry_class": "nested",
+        "id": "Ra4_Ri4_Q4",
+        "ratio": 4.0
+      }
+    ],
+    "seeds": {
+      "confirm": [
+        730001,
+        730998,
+        731995,
+        732992,
+        733989
+      ],
+      "screen": [
+        510001,
+        510998
+      ],
+      "tune": [
+        620001,
+        620998,
+        621995,
+        622992,
+        623989
+      ]
+    },
+    "source_hashes": {
+      "source/fresh_xmem.py": "55e072328ab8c501a302e357b58eaae8b3cdfcd8b4f4fbab419d73373a3d2543",
+      "source/original_mnist_ca.py": "4b42f379fafddf2fabe2ca284b8f019486db24bdd9767a54642cc7643eba6f67",
+      "source/r105_core.py": "12a67248c4d775081cee01504dd98a007c6a5368e14c09af00472641bc673040"
+    },
+    "stage_lambdas": {
+      "confirm": [
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1.0,
+        1.2,
+        1.4,
+        1.6,
+        1.8
+      ],
+      "screen": [
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1.0,
+        1.2,
+        1.4,
+        1.6,
+        1.8
+      ],
+      "tune": [
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.95,
+        1.0,
+        1.05,
+        1.1,
+        1.15,
+        1.2,
+        1.25,
+        1.3,
+        1.35,
+        1.4,
+        1.45,
+        1.5,
+        1.55,
+        1.6,
+        1.65,
+        1.7,
+        1.75,
+        1.8
+      ]
+    },
+    "stage_policies": {
+      "confirm": "Twelve previously unseen geometry-ratio configurations; nine lambda levels and new seeds; no outcome-dependent parameter choice",
+      "screen": "Development train/validation only; NO test feature extraction, prediction or label use; nine predeclared lambdas; 24 stratified configurations",
+      "selection": "One validation-profile medoid per screening geometry, constrained to ratio quotas 3/3/2 and anchor Ra4_Ri2_Q2; no test outcomes used",
+      "tune": "Eight representative configurations; entire 33-point lambda profile, new seeds; fixed ridge alpha; no winner chosen by test"
+    },
+    "xbit": {
+      "all_sequences": 32,
+      "alpha": 10.0,
+      "conditions": [
+        {
+          "distractors": 19,
+          "label": "20/30",
+          "write_fraction": 0.3
+        },
+        {
+          "distractors": 19,
+          "label": "20/60",
+          "write_fraction": 0.6
+        },
+        {
+          "distractors": 59,
+          "label": "60/30",
+          "write_fraction": 0.3
+        },
+        {
+          "distractors": 59,
+          "label": "60/60",
+          "write_fraction": 0.6
+        }
+      ],
+      "folds": 4,
+      "mask_seed": 15113,
+      "pool": 3,
+      "side": 24,
+      "steps_per_token": 2
+    }
+  },
+  "design_sha256": "a24d38f6f6c5afc9a3c89e13e6decebf43c27231d9a561a95ba565a768b6e0a9"
+}
